@@ -3,14 +3,23 @@
   "canal": {
     "suscriptores": 62,
     "vistas": 28378,
-    "videos": 242
+    "videos": 243
   },
   "videos": {
+    "_G2hMsucN10": {
+      "titulo": "Criteria le dio 18 % a Kast y Cadem 27 %: por qué no coinciden",
+      "publicado": "2026-11-28",
+      "estado": "public",
+      "vistas": 6,
+      "meGusta": 0,
+      "comentarios": 0,
+      "durSeg": 47
+    },
     "GsNAjyl1Lco": {
       "titulo": "El Danstar reabre la ruta a las Malvinas y Argentina responde",
       "publicado": "2026-11-27",
       "estado": "public",
-      "vistas": 98,
+      "vistas": 127,
       "meGusta": 3,
       "comentarios": 0,
       "durSeg": 52
@@ -194,15 +203,6 @@
       "meGusta": 0,
       "comentarios": 0,
       "durSeg": 54
-    },
-    "_G2hMsucN10": {
-      "titulo": "Criteria le dio 18 % a Kast y Cadem 27 %: por qué no coinciden",
-      "publicado": "2026-11-19",
-      "estado": "private",
-      "vistas": 0,
-      "meGusta": 0,
-      "comentarios": 0,
-      "durSeg": 47
     },
     "ZkKQ-PnUyN0": {
       "titulo": "El diésel subió 443 pesos por litro: por eso pararon los camioneros",
