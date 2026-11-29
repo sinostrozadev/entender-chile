@@ -3,14 +3,23 @@
   "canal": {
     "suscriptores": 62,
     "vistas": 28561,
-    "videos": 243
+    "videos": 244
   },
   "videos": {
+    "9p1sid6wEBQ": {
+      "titulo": "El Coordinador proyecta 1.207 MW para los centros de datos en 2030",
+      "publicado": "2026-11-29",
+      "estado": "public",
+      "vistas": 21,
+      "meGusta": 0,
+      "comentarios": 0,
+      "durSeg": 54
+    },
     "_G2hMsucN10": {
       "titulo": "Criteria le dio 18 % a Kast y Cadem 27 %: por qué no coinciden",
       "publicado": "2026-11-28",
       "estado": "public",
-      "vistas": 124,
+      "vistas": 158,
       "meGusta": 2,
       "comentarios": 0,
       "durSeg": 47
@@ -19,8 +28,8 @@
       "titulo": "El Danstar reabre la ruta a las Malvinas y Argentina responde",
       "publicado": "2026-11-27",
       "estado": "public",
-      "vistas": 272,
-      "meGusta": 4,
+      "vistas": 287,
+      "meGusta": 5,
       "comentarios": 0,
       "durSeg": 52
     },
@@ -194,15 +203,6 @@
       "meGusta": 0,
       "comentarios": 0,
       "durSeg": 50
-    },
-    "9p1sid6wEBQ": {
-      "titulo": "El Coordinador proyecta 1.207 MW para los centros de datos en 2030",
-      "publicado": "2026-11-19",
-      "estado": "private",
-      "vistas": 0,
-      "meGusta": 0,
-      "comentarios": 0,
-      "durSeg": 54
     },
     "ZkKQ-PnUyN0": {
       "titulo": "El diésel subió 443 pesos por litro: por eso pararon los camioneros",
@@ -2155,7 +2155,7 @@
       "vistas": 23,
       "meGusta": 0,
       "comentarios": 0,
-      "durSeg": 565
+      "durSeg": 566
     },
     "xYaG4nx-IkI": {
       "titulo": "Chile y Argentina ratifican la soberanía chilena sobre el Estrecho de Magallanes",
@@ -2224,7 +2224,7 @@
       "titulo": "¿Cómo funcionan los fondos generacionales y qué riesgo asumen?",
       "publicado": "2026-09-02",
       "estado": "public",
-      "vistas": 225,
+      "vistas": 226,
       "meGusta": 3,
       "comentarios": 1,
       "durSeg": 682
@@ -3590,7 +3590,7 @@
         "ctr": 0
       },
       "LiJfJjb0qjg": {
-        "impresiones": 48,
+        "impresiones": 49,
         "clics": 0,
         "ctr": 0
       },
@@ -3660,9 +3660,9 @@
         "ctr": 0
       },
       "h8nSAnrlKeQ": {
-        "impresiones": 143,
+        "impresiones": 144,
         "clics": 1,
-        "ctr": 0.7
+        "ctr": 0.69
       },
       "hAIUoWfxW-I": {
         "impresiones": 4,
@@ -3705,7 +3705,7 @@
         "ctr": 0
       },
       "nvG_C4evsL8": {
-        "impresiones": 357,
+        "impresiones": 358,
         "clics": 1,
         "ctr": 0.28
       },
@@ -3920,9 +3920,9 @@
         "ctr": 0
       },
       "x42q1499zPo": {
-        "impresiones": 64,
+        "impresiones": 65,
         "clics": 1,
-        "ctr": 1.56
+        "ctr": 1.54
       },
       "2Zgbao3IU9k": {
         "impresiones": 8,
@@ -4450,14 +4450,14 @@
         "ctr": 0.53
       },
       "MJYIoVRvkpc": {
-        "impresiones": 107,
+        "impresiones": 108,
         "clics": 0,
         "ctr": 0
       },
       "PzaH_21YAq8": {
-        "impresiones": 73,
+        "impresiones": 72,
         "clics": 2,
-        "ctr": 2.74
+        "ctr": 2.78
       },
       "WgmtB5GYv88": {
         "impresiones": 73,
@@ -4610,9 +4610,9 @@
         "ctr": 0
       },
       "8utjNIbYeKk": {
-        "impresiones": 171,
+        "impresiones": 172,
         "clics": 3,
-        "ctr": 1.75
+        "ctr": 1.74
       },
       "3gbSN-WK1NQ": {
         "impresiones": 1,
@@ -4756,7 +4756,7 @@
         "ctr": 0.46
       },
       "2026-11-25": {
-        "impresiones": 127,
+        "impresiones": 132,
         "ctr": 0
       },
       "2026-11-26": {
