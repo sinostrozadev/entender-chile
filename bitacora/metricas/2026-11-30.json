@@ -2,16 +2,25 @@
   "fecha": "2026-11-30",
   "canal": {
     "suscriptores": 63,
-    "vistas": 28943,
-    "videos": 244
+    "vistas": 29023,
+    "videos": 245
   },
   "videos": {
+    "jNTlJgWvPzs": {
+      "titulo": "El SII proyectó cobrar US$ 100 millones a las apuestas: ¿lo cobrarías?",
+      "publicado": "2026-11-30",
+      "estado": "public",
+      "vistas": 11,
+      "meGusta": 0,
+      "comentarios": 0,
+      "durSeg": 50
+    },
     "9p1sid6wEBQ": {
       "titulo": "El Coordinador proyecta 1.207 MW para los centros de datos en 2030",
       "publicado": "2026-11-29",
       "estado": "public",
-      "vistas": 69,
-      "meGusta": 2,
+      "vistas": 73,
+      "meGusta": 3,
       "comentarios": 0,
       "durSeg": 54
     },
@@ -19,7 +28,7 @@
       "titulo": "Criteria le dio 18 % a Kast y Cadem 27 %: por qué no coinciden",
       "publicado": "2026-11-28",
       "estado": "public",
-      "vistas": 307,
+      "vistas": 310,
       "meGusta": 3,
       "comentarios": 0,
       "durSeg": 47
@@ -109,7 +118,7 @@
       "titulo": "Si el Congreso no despacha el Presupuesto 2027, rige el del Presidente",
       "publicado": "2026-11-26",
       "estado": "public",
-      "vistas": 31,
+      "vistas": 32,
       "meGusta": 1,
       "comentarios": 0,
       "durSeg": 47
@@ -136,7 +145,7 @@
       "titulo": "Desempleo: 11,8 % en Ñuble y 4,0 % en Aysén, en el mismo país",
       "publicado": "2026-11-24",
       "estado": "public",
-      "vistas": 314,
+      "vistas": 318,
       "meGusta": 1,
       "comentarios": 0,
       "durSeg": 53
@@ -194,15 +203,6 @@
       "meGusta": 0,
       "comentarios": 0,
       "durSeg": 47
-    },
-    "jNTlJgWvPzs": {
-      "titulo": "El SII proyectó cobrar US$ 100 millones a las apuestas: ¿lo cobrarías?",
-      "publicado": "2026-11-19",
-      "estado": "private",
-      "vistas": 0,
-      "meGusta": 0,
-      "comentarios": 0,
-      "durSeg": 50
     },
     "ZkKQ-PnUyN0": {
       "titulo": "El diésel subió 443 pesos por litro: por eso pararon los camioneros",
@@ -1450,7 +1450,7 @@
       "titulo": "Muere un trabajador en Minera Escondida mientras hacía mantención #Shorts",
       "publicado": "2026-09-23",
       "estado": "public",
-      "vistas": 494,
+      "vistas": 495,
       "meGusta": 3,
       "comentarios": 1,
       "durSeg": 42
@@ -2378,6 +2378,12 @@
       "segProm": 29,
       "pct": 69.2
     },
+    "GsNAjyl1Lco": {
+      "vistas": 253,
+      "minutos": 221,
+      "segProm": 87,
+      "pct": 168.4
+    },
     "b1psBJOt40A": {
       "vistas": 951,
       "minutos": 199,
@@ -2407,6 +2413,12 @@
       "minutos": 72,
       "segProm": 42,
       "pct": 99.8
+    },
+    "8utjNIbYeKk": {
+      "vistas": 37,
+      "minutos": 71,
+      "segProm": 192,
+      "pct": 27.2
     },
     "PzaH_21YAq8": {
       "vistas": 314,
@@ -2444,6 +2456,12 @@
       "segProm": 22,
       "pct": 55.4
     },
+    "_G2hMsucN10": {
+      "vistas": 116,
+      "minutos": 34,
+      "segProm": 40,
+      "pct": 85.8
+    },
     "7lV_qn0ojp8": {
       "vistas": 41,
       "minutos": 29,
@@ -2462,12 +2480,6 @@
       "segProm": 37,
       "pct": 15.5
     },
-    "GsNAjyl1Lco": {
-      "vistas": 78,
-      "minutos": 22,
-      "segProm": 27,
-      "pct": 52.6
-    },
     "XD1nkL2B5Pc": {
       "vistas": 108,
       "minutos": 19,
@@ -2480,11 +2492,11 @@
       "segProm": 276,
       "pct": 46.2
     },
-    "8utjNIbYeKk": {
-      "vistas": 18,
-      "minutos": 16,
-      "segProm": 98,
-      "pct": 13.8
+    "SzvOA3sxa04": {
+      "vistas": 8,
+      "minutos": 15,
+      "segProm": 129,
+      "pct": 18.7
     },
     "raUYcRyD6-8": {
       "vistas": 56,
@@ -2505,7 +2517,7 @@
       "pct": 42.9
     },
     "WgmtB5GYv88": {
-      "vistas": 26,
+      "vistas": 27,
       "minutos": 10,
       "segProm": 51,
       "pct": 101.8
@@ -2515,12 +2527,6 @@
       "minutos": 10,
       "segProm": 50,
       "pct": 110.2
-    },
-    "SzvOA3sxa04": {
-      "vistas": 6,
-      "minutos": 10,
-      "segProm": 121,
-      "pct": 17.5
     },
     "FI_7V_pOlwQ": {
       "vistas": 3,
@@ -2595,10 +2601,10 @@
       "pct": 71.7
     },
     "9Eb-1KD5BqE": {
-      "vistas": 42,
-      "minutos": 2,
-      "segProm": 27,
-      "pct": 65.9
+      "vistas": 43,
+      "minutos": 3,
+      "segProm": 30,
+      "pct": 72.4
     },
     "NkQ1XVfzGHY": {
       "vistas": 11,
@@ -2958,28 +2964,28 @@
   "fuentes": {
     "canal": {
       "SHORTS": {
-        "vistas": 6103,
-        "minutos": 1517
+        "vistas": 6381,
+        "minutos": 1745
       },
       "YT_SEARCH": {
-        "vistas": 406,
-        "minutos": 103
+        "vistas": 420,
+        "minutos": 114
       },
       "RELATED_VIDEO": {
-        "vistas": 71,
-        "minutos": 93
+        "vistas": 77,
+        "minutos": 129
       },
       "SUBSCRIBER": {
-        "vistas": 53,
-        "minutos": 64
+        "vistas": 65,
+        "minutos": 81
+      },
+      "YT_OTHER_PAGE": {
+        "vistas": 49,
+        "minutos": 22
       },
       "YT_CHANNEL": {
         "vistas": 48,
         "minutos": 40
-      },
-      "YT_OTHER_PAGE": {
-        "vistas": 45,
-        "minutos": 20
       },
       "EXT_URL": {
         "vistas": 10,
@@ -3125,6 +3131,131 @@
             0.217,
             0.217,
             0.217
+          ]
+        }
+      },
+      "8utjNIbYeKk": {
+        "fuentes": {
+          "SUBSCRIBER": 22,
+          "RELATED_VIDEO": 11,
+          "YT_CHANNEL": 2,
+          "YT_SEARCH": 1,
+          "YT_OTHER_PAGE": 1,
+          "NO_LINK_OTHER": 0
+        },
+        "curva": {
+          "p01": 96,
+          "p03": 59,
+          "p05": 59,
+          "p10": 50,
+          "p25": 36,
+          "p50": 23,
+          "p75": 14,
+          "caidaMayor": {
+            "segundo": 7,
+            "puntos": 23
+          },
+          "serie": [
+            1.091,
+            0.955,
+            0.727,
+            0.591,
+            0.591,
+            0.591,
+            0.591,
+            0.591,
+            0.545,
+            0.545,
+            0.5,
+            0.455,
+            0.455,
+            0.455,
+            0.455,
+            0.455,
+            0.455,
+            0.409,
+            0.409,
+            0.409,
+            0.409,
+            0.364,
+            0.364,
+            0.364,
+            0.364,
+            0.364,
+            0.364,
+            0.364,
+            0.364,
+            0.318,
+            0.318,
+            0.318,
+            0.318,
+            0.318,
+            0.318,
+            0.318,
+            0.318,
+            0.318,
+            0.318,
+            0.318,
+            0.273,
+            0.273,
+            0.273,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.227,
+            0.227,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.182,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.136,
+            0.091
           ]
         }
       },
@@ -3496,16 +3627,6 @@
           ]
         }
       },
-      "8utjNIbYeKk": {
-        "fuentes": {
-          "SUBSCRIBER": 10,
-          "RELATED_VIDEO": 5,
-          "YT_CHANNEL": 2,
-          "YT_SEARCH": 1,
-          "NO_LINK_OTHER": 0
-        },
-        "curva": null
-      },
       "h8nSAnrlKeQ": {
         "fuentes": {
           "YT_SEARCH": 20
@@ -3562,7 +3683,7 @@
         "ctr": 0
       },
       "9Eb-1KD5BqE": {
-        "impresiones": 430,
+        "impresiones": 431,
         "clics": 5,
         "ctr": 1.16
       },
@@ -4758,8 +4879,8 @@
         "ctr": 0
       },
       "2026-11-26": {
-        "impresiones": 170,
-        "ctr": 1.18
+        "impresiones": 171,
+        "ctr": 1.17
       },
       "2026-11-27": {
         "impresiones": 222,
