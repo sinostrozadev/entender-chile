@@ -844,5 +844,14 @@
     "vistasLargos": 2432,
     "vistasShorts": 26457,
     "horasEst": 177.52
+  },
+  {
+    "fecha": "2026-12-02",
+    "subs": 63,
+    "vistasTotales": 29034,
+    "vistasCanal": 29181,
+    "vistasLargos": 2434,
+    "vistasShorts": 26577,
+    "horasEst": 177.62
   }
 ]
