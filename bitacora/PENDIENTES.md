@@ -50,6 +50,31 @@ tiene flujo y render desde el 02-11-2026 y está en piloto.
 
 ## DEPENDEN DE SANTIAGO
 
+- [ ] **03-12, la compuerta del día 14 dio CERRAR y el apagado quedó sin
+      ejecutar: dos decisiones que son tuyas.** La revisión semanal de hoy
+      (`bitacora/semanal/2026-12-03.md`, primera línea `DECISIÓN: CERRAR`)
+      aplicó la regla del 13-11-2026 con 0 de 7 criterios cumplidos: mediana de
+      vistas de los Shorts nuevos a 72 h 38 contra meta 300, 0 Shorts sobre
+      1.000 contra meta 2, % visto mediano 56,2 % contra meta 75 %, CTR de la
+      carátula del largo del 25-11 a 72 h 2,81 % contra meta 4 %, retención a
+      los 30 s sin dato en Analytics, 42 vistas del largo contra meta 800 y
+      0,14 suscriptores por día contra meta 3. Lo que la rutina sí hizo: la
+      revisión, la entrada en `estrategia/decisiones.md`, no escribir los
+      guiones de la semana del 10-12-2026 y avisarte el mismo día. Lo que falta,
+      y es tuyo: **(a)** las 8 piezas del 03-12 al 09-12-2026 están subidas y
+      programadas en YouTube, privadas, y se publican solas si no las frenas
+      desde Studio (regla 19); decide si las dejas correr o las paras, porque
+      son las últimas. **(b)** apagar las tres rutinas, plan semanal
+      `trig_01BLVuzow3cvDVY6ffn7okKL`, revisión diaria
+      `trig_012bFrH9XnJMjV74uHxVYz8c` y observatorio
+      `trig_01MzKjYwnyH8PfJfCBrtJvv4`, y `producir.yml`, más pasar el cupo a
+      Línea Punteada y En Números Rojos. La rutina no las apagó a propósito:
+      desmantelar la máquina de producción desde una sesión automática, sin
+      nadie mirando y con las piezas programadas todavía en pie, deja el cierre
+      a medias igual, y se apaga o se reanuda en un comando. Si no contestas no
+      se produce nada nuevo igual: la revisión diaria y el plan semanal leen
+      `DECISIÓN: CERRAR` y se detienen.
+
 - [ ] **19-11, el plan semanal no puede abrir fuentes primarias: la red del
       entorno de la nube bloquea todos los dominios.** En la rutina del plan
       semanal del 19-11-2026 fallaron por DNS `www.puertosanantonio.com`,

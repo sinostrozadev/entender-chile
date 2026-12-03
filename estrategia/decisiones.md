@@ -1394,3 +1394,52 @@ Santiago el mismo día.
 
 **Decidió**: Claude, por el mandato del 04-11-2026, en la revisión semanal del
 26-11-2026.
+
+## 2026-12-03 - Compuerta del día 14: CERRAR la producción de video (Estrategia C2)
+
+**Qué**: se aplica la regla de decisión de la compuerta del día 14 (entrada del
+13-11-2026). Al 03-12-2026 se cumplen **0 de los 7 criterios** a 14 días, y 0 o 1
+criterio manda **CERRAR**: no se publican más piezas nuevas, el canal queda
+publicado, se apagan las tres rutinas y `producir.yml`, y el cupo pasa a Línea
+Punteada y En Números Rojos. Esta sesión no escribió los guiones de la semana del
+10-12-2026 y no existe `contenido/semana/2026-12-10/`.
+
+**Los números** (tabla completa en `bitacora/semanal/2026-12-03.md` §2, datos de
+`bitacora/metricas/2026-12-03.json` y `impresiones-diario.json`): mediana de
+vistas de los Shorts nuevos a 72 h **38** con meta 300 y línea base 48; **0**
+Shorts sobre 1.000 vistas con meta 2, el mejor en 319; % visto mediano **56,2 %**
+con meta 75 % y línea base 69,5 %; CTR de la carátula del largo del 25-11 a 72 h
+**2,81 %** con meta 4 %; retención a los 30 s **sin dato** de Analytics, que
+cuenta como no cumplido; vistas del largo del 25-11 **42** con meta 800;
+suscriptores **0,14 por día** con meta 3 y línea base 0,63.
+
+**Por qué no se discute**: cuatro de los siete criterios quedaron peor que la
+línea base del formato viejo que la A venía a reemplazar (38 contra 48 vistas,
+56,2 % contra 69,5 % visto, 0,14 contra 0,63 suscriptores por día, 42 contra 45
+vistas del largo). La A se aprobó el 13-11-2026 para mover esos números en 14
+días con una compuerta escrita de antemano justamente para no re-litigarla con
+los resultados a la vista.
+
+**Lo que sí se aprendió, y cambia cómo se mide de aquí en adelante**: el problema
+medible de este canal es **reparto, no formato**. En dos semanas las impresiones
+por Short fueron de 1 a 198; con 40 impresiones ninguna primera frase llega a 300
+vistas. Donde el formato nuevo sí pudo decidir, convirtió: 157,4 % y 110,2 % de %
+visto son loops reales, y el CTR de la carátula pasó de 0,56 % a 2,81 %. Por eso
+queda escrito que **un formato en un canal sin alcance se mide con tasas (% visto,
+CTR, clics por impresión) y nunca con conteos de vistas**, que están dominados por
+el reparto y no por el guion. Los dos mejores Shorts de las dos semanas (Criteria
+y Kast, 310 vistas; el Danstar, 291) fueron los dos de nombre propio con conflicto
+vivo, o sea la decisión del 26-11-2026 era correcta y llegó tarde.
+
+**Lo que esta decisión NO hace**: no borra el canal ni el repo, no toca
+`bitacora/` ni `estrategia/`, y no frena las 8 piezas del 03-12 al 09-12 que ya
+están subidas y programadas en YouTube, porque eso solo se hace desde Studio y es
+de Santiago (regla 19). El apagado de las tres rutinas y de `producir.yml` quedó
+en `bitacora/PENDIENTES.md` y no se ejecutó en esta sesión: desmantelar la máquina
+de producción desde una rutina automática, sin nadie mirando y con las piezas
+programadas todavía en pie, deja el cierre a medias igual; se apaga en un comando
+cuando Santiago haya visto los números, y se reanuda igual de rápido.
+
+**Decidió**: la compuerta, escrita y aprobada por Santiago el 13-11-2026 y
+aplicada por Claude el 03-12-2026 sin negociarla. Informado a Santiago el mismo
+día con los 7 números.
