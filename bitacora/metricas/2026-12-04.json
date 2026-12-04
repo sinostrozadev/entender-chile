@@ -3,9 +3,18 @@
   "canal": {
     "suscriptores": 63,
     "vistas": 29466,
-    "videos": 249
+    "videos": 250
   },
   "videos": {
+    "Dl6mmj8AosI": {
+      "titulo": "El Ejército corta 46 mil millones con Airbus por los Cougar",
+      "publicado": "2026-12-04",
+      "estado": "public",
+      "vistas": 12,
+      "meGusta": 2,
+      "comentarios": 0,
+      "durSeg": 53
+    },
     "KlCuWhf1q1Y": {
       "titulo": "Sala cuna universal: el 0,30 % lo paga el empleador, el copago no",
       "publicado": "2026-12-03",
@@ -28,7 +37,7 @@
       "titulo": "Valparaíso se llama el Puerto Principal y la pelea es por otro muelle",
       "publicado": "2026-12-02",
       "estado": "public",
-      "vistas": 176,
+      "vistas": 179,
       "meGusta": 1,
       "comentarios": 0,
       "durSeg": 47
@@ -73,7 +82,7 @@
       "titulo": "El Danstar reabre la ruta a las Malvinas y Argentina responde",
       "publicado": "2026-11-27",
       "estado": "public",
-      "vistas": 300,
+      "vistas": 298,
       "meGusta": 5,
       "comentarios": 0,
       "durSeg": 52
@@ -131,15 +140,6 @@
       "meGusta": 0,
       "comentarios": 0,
       "durSeg": 54
-    },
-    "Dl6mmj8AosI": {
-      "titulo": "El Ejército corta 46 mil millones con Airbus por los Cougar",
-      "publicado": "2026-11-26",
-      "estado": "private",
-      "vistas": 0,
-      "meGusta": 0,
-      "comentarios": 0,
-      "durSeg": 53
     },
     "ubKUVcQXzEY": {
       "titulo": "Si el Congreso no despacha el Presupuesto 2027, rige el del Presidente",
