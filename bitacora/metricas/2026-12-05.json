@@ -2,15 +2,24 @@
   "fecha": "2026-12-05",
   "canal": {
     "suscriptores": 64,
-    "vistas": 29520,
-    "videos": 250
+    "vistas": 30551,
+    "videos": 251
   },
   "videos": {
+    "bQLYwZ13Okc": {
+      "titulo": "Los tribunales ordenaron 3,88 billones en pensiones: ¿se pagaron?",
+      "publicado": "2026-12-05",
+      "estado": "public",
+      "vistas": 24,
+      "meGusta": 0,
+      "comentarios": 0,
+      "durSeg": 54
+    },
     "Dl6mmj8AosI": {
       "titulo": "El Ejército corta 46 mil millones con Airbus por los Cougar",
       "publicado": "2026-12-04",
       "estado": "public",
-      "vistas": 1028,
+      "vistas": 1048,
       "meGusta": 16,
       "comentarios": 0,
       "durSeg": 53
@@ -28,7 +37,7 @@
       "titulo": "¿Por qué Valparaíso dejó de ser el Puerto Principal?",
       "publicado": "2026-12-02",
       "estado": "public",
-      "vistas": 63,
+      "vistas": 64,
       "meGusta": 1,
       "comentarios": 0,
       "durSeg": 630
@@ -46,7 +55,7 @@
       "titulo": "San Antonio se queda sin espacio y el muelle nuevo llega en 2036",
       "publicado": "2026-12-01",
       "estado": "public",
-      "vistas": 162,
+      "vistas": 161,
       "meGusta": 2,
       "comentarios": 0,
       "durSeg": 47
@@ -82,7 +91,7 @@
       "titulo": "El Danstar reabre la ruta a las Malvinas y Argentina responde",
       "publicado": "2026-11-27",
       "estado": "public",
-      "vistas": 299,
+      "vistas": 300,
       "meGusta": 5,
       "comentarios": 0,
       "durSeg": 52
@@ -131,15 +140,6 @@
       "meGusta": 0,
       "comentarios": 0,
       "durSeg": 50
-    },
-    "bQLYwZ13Okc": {
-      "titulo": "Los tribunales ordenaron 3,88 billones en pensiones: ¿se pagaron?",
-      "publicado": "2026-11-26",
-      "estado": "private",
-      "vistas": 0,
-      "meGusta": 0,
-      "comentarios": 0,
-      "durSeg": 54
     },
     "ubKUVcQXzEY": {
       "titulo": "Si el Congreso no despacha el Presupuesto 2027, rige el del Presidente",
@@ -2143,7 +2143,7 @@
       "titulo": "Cinco cosas que hay que saber hoy, Viernes, 4 de septiembre #Shorts",
       "publicado": "2026-09-04",
       "estado": "public",
-      "vistas": 393,
+      "vistas": 394,
       "meGusta": 6,
       "comentarios": 0,
       "durSeg": 50
