@@ -3,14 +3,23 @@
   "canal": {
     "suscriptores": 64,
     "vistas": 30693,
-    "videos": 251
+    "videos": 252
   },
   "videos": {
+    "urpwED75he0": {
+      "titulo": "Presupuesto 2027: vuelven 40 mil horas docentes, ¿y las 43 mil?",
+      "publicado": "2026-12-06",
+      "estado": "public",
+      "vistas": 8,
+      "meGusta": 0,
+      "comentarios": 0,
+      "durSeg": 50
+    },
     "bQLYwZ13Okc": {
       "titulo": "Los tribunales ordenaron 3,88 billones en pensiones: ¿se pagaron?",
       "publicado": "2026-12-05",
       "estado": "public",
-      "vistas": 117,
+      "vistas": 136,
       "meGusta": 1,
       "comentarios": 0,
       "durSeg": 54
@@ -19,7 +28,7 @@
       "titulo": "El Ejército corta 46 mil millones con Airbus por los Cougar",
       "publicado": "2026-12-04",
       "estado": "public",
-      "vistas": 1102,
+      "vistas": 1103,
       "meGusta": 16,
       "comentarios": 0,
       "durSeg": 53
@@ -55,7 +64,7 @@
       "titulo": "San Antonio se queda sin espacio y el muelle nuevo llega en 2036",
       "publicado": "2026-12-01",
       "estado": "public",
-      "vistas": 161,
+      "vistas": 162,
       "meGusta": 2,
       "comentarios": 0,
       "durSeg": 47
@@ -91,7 +100,7 @@
       "titulo": "El Danstar reabre la ruta a las Malvinas y Argentina responde",
       "publicado": "2026-11-27",
       "estado": "public",
-      "vistas": 302,
+      "vistas": 304,
       "meGusta": 5,
       "comentarios": 0,
       "durSeg": 52
@@ -131,15 +140,6 @@
       "meGusta": 0,
       "comentarios": 0,
       "durSeg": 52
-    },
-    "urpwED75he0": {
-      "titulo": "Presupuesto 2027: vuelven 40 mil horas docentes, ¿y las 43 mil?",
-      "publicado": "2026-11-26",
-      "estado": "private",
-      "vistas": 0,
-      "meGusta": 0,
-      "comentarios": 0,
-      "durSeg": 50
     },
     "ubKUVcQXzEY": {
       "titulo": "Si el Congreso no despacha el Presupuesto 2027, rige el del Presidente",
@@ -1333,7 +1333,7 @@
       "titulo": "El crimen del carabinero en Renca suma un segundo detenido: así operaba la red #Shorts",
       "publicado": "2026-09-28",
       "estado": "public",
-      "vistas": 744,
+      "vistas": 745,
       "meGusta": 26,
       "comentarios": 0,
       "durSeg": 56
