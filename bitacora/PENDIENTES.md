@@ -946,6 +946,18 @@ saber en qué etapa va. Se borra al cumplirse.
 
 - [ ] **02-11: la captura reescribe la fecha de cabecera según la clase `.cab-fecha` de la web.** `scripts/largo-diario.js` depende de ese nombre; si la web la cambia, la línea de la fecha se esconde en el render. Solo actuar si la web cambia (agregar una prueba o fijar el selector). Dueño: día.
 
+- [ ] **06-12, HOY: la revisión diaria del 05-12 no marcó un Short que ya
+      pasaba 1.000 vistas.** `bitacora/metricas/2026-12-05.json` (video
+      `Dl6mmj8AosI`, "El Ejército corta 46 mil millones con Airbus por los
+      Cougar") tenía 1048 vistas ese día, pero `bitacora/diaria/2026-12-05.md`
+      cierra con "Nada cruzó 1.000 vistas". Hoy sigue sobre el umbral: 1102
+      vistas en `bitacora/metricas/2026-12-06.json`, notificado en esta
+      revisión. `prompts/revision-diaria.md` paso 5 dice "si un Short pasó
+      las 1.000 vistas" sin aclarar si es el cruce de ese día o cualquier
+      Short que esté sobre el umbral; conviene que diga explícitamente que
+      revisa el estado actual de todos los Shorts del formato nuevo, no solo
+      los que cruzaron hoy. Dueño: noche, para aclarar el paso 5.
+
 ---
 
 ## Ideas para retomar (no son tareas todavía)
