@@ -1,0 +1,3003 @@
+{
+ "fecha": "2026-12-07",
+ "generado": "2026-12-07T16:25:50.166Z",
+ "fuentes_consultadas": 22,
+ "fuentes_caidas": [
+  {
+   "id": "economia",
+   "url": "https://news.google.com/rss/search?q=Chile%20(econom%C3%ADa%20OR%20IPC%20OR%20d%C3%B3lar%20OR%20%22Banco%20Central%22%20OR%20inflaci%C3%B3n)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 429"
+  },
+  {
+   "id": "trabajo",
+   "url": "https://news.google.com/rss/search?q=Chile%20(empleo%20OR%20salario%20OR%20pensiones%20OR%20AFP%20OR%20sindicato)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "gobierno",
+   "url": "https://news.google.com/rss/search?q=Chile%20(Gobierno%20OR%20Presidente%20OR%20ministro%20OR%20%22La%20Moneda%22)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "gnews-portada",
+   "url": "https://news.google.com/rss?hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "congreso",
+   "url": "https://news.google.com/rss/search?q=Chile%20(Congreso%20OR%20%22proyecto%20de%20ley%22%20OR%20Senado%20OR%20%22C%C3%A1mara%20de%20Diputados%22)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "regiones",
+   "url": "https://news.google.com/rss/search?q=Chile%20(municipalidad%20OR%20gobernador%20OR%20%22regi%C3%B3n%20de%22%20OR%20alcalde)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "ciencia",
+   "url": "https://news.google.com/rss/search?q=Chile%20(ciencia%20OR%20tecnolog%C3%ADa%20OR%20investigaci%C3%B3n%20OR%20astronom%C3%ADa)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "seguridad",
+   "url": "https://news.google.com/rss/search?q=Chile%20(fiscal%C3%ADa%20OR%20formalizaci%C3%B3n%20OR%20%22crimen%20organizado%22%20OR%20homicidios%20OR%20Carabineros)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "plata-publica",
+   "url": "https://news.google.com/rss/search?q=Chile%20(Contralor%C3%ADa%20OR%20%22fraude%20al%20fisco%22%20OR%20%22fondos%20p%C3%BAblicos%22%20OR%20sumario%20OR%20malversaci%C3%B3n)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "clima",
+   "url": "https://news.google.com/rss/search?q=Chile%20(Senapred%20OR%20alerta%20OR%20%22sistema%20frontal%22%20OR%20emergencia%20OR%20sequ%C3%ADa)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "vivienda",
+   "url": "https://news.google.com/rss/search?q=Chile%20(vivienda%20OR%20subsidio%20OR%20Minvu%20OR%20campamentos%20OR%20arriendo)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "salud",
+   "url": "https://news.google.com/rss/search?q=Chile%20(Fonasa%20OR%20isapres%20OR%20hospital%20OR%20salud%20OR%20licencias%20m%C3%A9dicas)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "latam",
+   "url": "https://news.google.com/rss/search?q=(Argentina%20OR%20Per%C3%BA%20OR%20Bolivia%20OR%20Brasil)%20(crisis%20OR%20elecciones%20OR%20gobierno%20OR%20econom%C3%ADa)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "educacion",
+   "url": "https://news.google.com/rss/search?q=Chile%20(educaci%C3%B3n%20OR%20colegios%20OR%20Mineduc%20OR%20profesores%20OR%20SLEP)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  },
+  {
+   "id": "internacional",
+   "url": "https://news.google.com/rss/search?q=Chile%20(Canciller%C3%ADa%20OR%20%22relaciones%20exteriores%22%20OR%20frontera%20OR%20aranceles%20OR%20exportaciones)%20when%3A1d&hl=es-419&gl=CL&ceid=CL:es-419",
+   "error": "HTTP 503"
+  }
+ ],
+ "total_bruto": 191,
+ "ventana_desde": "2026-12-06T03:00:00.000Z",
+ "descartadas_por_antiguas": 32,
+ "sin_fecha": 0,
+ "total_unico": 159,
+ "continuan_de_dias_previos": 11,
+ "destacadas": 30,
+ "ruido_probable": 0,
+ "noticias": [
+  {
+   "clave": "abren asi comercio este funcionara malls martes supermercados",
+   "titulo": "¿Abren supermercados y malls? Así funcionará el comercio este martes",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/servicios/noticia/abren-supermercados-y-malls-asi-funcionara-el-comercio-este-martes/",
+   "publicado": "Mon, 07 Dec 2026 13:55:08 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "acuerdo banco central comprar debe dejar dolares economistas entre hay reservas restituir",
+   "titulo": "¿El Banco Central debe dejar de comprar dólares para restituir sus reservas?: no hay acuerdo entre economistas",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/el-banco-central-debe-dejar-de-comprar-dolares-para-restituir-sus-reservas-no-hay-acuerdo-entre-economistas/",
+   "publicado": "Mon, 07 Dec 2026 10:00:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "bellavista esperan intervenir",
+   "titulo": "¿Qué esperan para intervenir Bellavista?",
+   "medio": "Ex-Ante",
+   "url": "https://www.ex-ante.cl/opinion/que-esperan-intervenir-bellavista/",
+   "publicado": "Mon, 07 Dec 2026 13:55:04 +0000",
+   "origen": "exante",
+   "origenes": [
+    "exante"
+   ],
+   "areas": [],
+   "medios": [
+    "Ex-Ante"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "como copas descendio equipos internacionales liga primera quedo quien revisa tabla van",
+   "titulo": "¿Quién descendió? ¿Qué equipos van a copas internacionales? Revisa cómo quedó la tabla de la Liga de Primera",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/quien-descendio-que-equipos-van-a-copas-interncionales-revisa-como-quedo-la-tabla-de-la-liga-de-primera/",
+   "publicado": "Mon, 07 Dec 2026 13:59:01 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "categoria chile ciudades mundial puede tener",
+   "titulo": "“Chile puede tener ciudades de categoría mundial”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/videos/noticia/chile-puede-tener-ciudades-de-categoria-mundial/",
+   "publicado": "Mon, 07 Dec 2026 12:00:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "criticas dato dipres este lunes mata poduje reaparecio reforzo relato",
+   "titulo": "“Dato mata relato”: Poduje reapareció este lunes y reforzó críticas a la Dipres",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.cl/dato-mata-relato-poduje-reaparecio-este-lunes-y-reforzo-criticas-a-la-dipres/",
+   "publicado": "Mon, 07 Dec 2026 14:34:02 +0000",
+   "origen": "lanacion",
+   "origenes": [
+    "lanacion"
+   ],
+   "areas": [],
+   "medios": [
+    "La Nación"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "argentina campo elogios jugadores llena mejor pizarro vicente",
+   "titulo": "“De los jugadores de campo, el mejor”: Vicente Pizarro se llena de elogios en Argentina",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/de-los-jugadores-de-campo-el-mejor-vicente-pizarro-se-llena-de-elogios-en-argentina/",
+   "publicado": "Mon, 07 Dec 2026 15:25:20 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "ante atletico betis cataloga espana exhibicion frente leyenda partido pellegrini rinde siglo",
+   "titulo": "“El partido del siglo”: España se rinde ante la exhibición del Betis frente al Atlético y cataloga a Pellegrini de leyenda",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/el-partido-del-siglo-espana-se-rinde-ante-la-exhibicion-del-betis-frente-al-atletico-y-cataloga-a-pellegrini-de-leyenda/",
+   "publicado": "Mon, 07 Dec 2026 10:12:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "alucina atleti betis desgraciado famoso haberte hazana pellegrini perdido pobre ser streamer",
+   "titulo": "“Es de ser un pobre desgraciado haberte perdido el Atleti vs. Betis”: famoso streamer alucina con la hazaña de Pellegrini",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/es-de-ser-un-pobre-desgraciado-haberte-perdido-el-atleti-vs-betis-famoso-streamer-alucina-con-la-hazana-de-pellegrini/",
+   "publicado": "Mon, 07 Dec 2026 10:12:12 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "arbitro brasil contra denuncia diego flores fuiste grave javier mendez pasear personal",
+   "titulo": "“Es personal” y “fuiste a pasear a Brasil”: La grave denuncia de Javier Mendez contra el árbitro Diego Flores",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.cl/es-personal-y-fuiste-a-pasear-a-brasil-la-grave-denuncia-de-javier-mendez-contra-el-arbitro-diego-flores/",
+   "publicado": "Mon, 07 Dec 2026 14:09:29 +0000",
+   "origen": "lanacion",
+   "origenes": [
+    "lanacion"
+   ],
+   "areas": [],
+   "medios": [
+    "La Nación"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "“Fuiste a pasear a Brasil”: Javier Méndez denuncia provocación del juez Diego Flores a Iván Román"
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "calladitos contra descargo estuvieron perder salir segundos sub tecnico titulo",
+   "titulo": "“Estuvieron a 40 segundos de salir calladitos”: el descargo del técnico de la U contra la UC tras perder el título Sub 20",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/estuvieron-a-40-segundos-de-salir-calladitos-el-descargo-del-tecnico-de-la-u-contra-la-uc-tras-perder-el-titulo-sub-20/",
+   "publicado": "Mon, 07 Dec 2026 10:12:18 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "brasil denuncia diego flores fuiste ivan javier juez mendez pasear provocacion roman",
+   "titulo": "“Fuiste a pasear a Brasil”: Javier Méndez denuncia provocación del juez Diego Flores a Iván Román",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/fuiste-a-pasear-a-brasil-javier-mendez-denuncia-provocacion-del-juez-diego-flores-a-ivan-roman/",
+   "publicado": "Mon, 07 Dec 2026 13:40:40 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "“Es personal” y “fuiste a pasear a Brasil”: La grave denuncia de Javier Mendez contra el árbitro Diego Flores"
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "aborda aguad chile federacion fernando futbol pidieron postulacion presidencia",
+   "titulo": "“Me lo pidieron”: Fernando Aguad aborda su postulación a la presidencia de la Federación de Fútbol de Chile",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/me-lo-pidieron-fernando-aguad-aborda-su-postulacion-a-la-presidencia-de-la-federacion-de-futbol-de-chile/",
+   "publicado": "Mon, 07 Dec 2026 10:12:05 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "altura autocritica clasificar copas estuvimos internacionales palestino representamos",
+   "titulo": "“No estuvimos a la altura de lo que representamos”: la autocrítica de Palestino tras no clasificar a copas internacionales",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/no-estuvimos-a-la-altura-de-lo-que-representamos-la-autocritica-de-palestino-tras-no-clasificar-a-copas-internacionales/",
+   "publicado": "Mon, 07 Dec 2026 15:43:42 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "animada beyond estrena imax man pelicula primera sera spider spider the trailer verse",
+   "titulo": "\"Spider-Man: Beyond the Spider-Verse\" estrena trailer: Será la primera película animada para IMAX",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/cine/spider-man-beyond-the-spider-verse-estrena-trailer-sera-la-primera/2026-12-07/082250.html",
+   "publicado": "Mon, 07 Dec 2026 08:22:50 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "boys confirma estreno precuela presenta risin the trailer vought",
+   "titulo": "\"Vought Risin\", la precuela de \"The Boys\", presenta trailer y confirma estreno",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/streaming/vought-risin-la-precuela-de-the-boys-presenta-trailer-y-confirma/2026-12-07/084027.html",
+   "publicado": "Mon, 07 Dec 2026 08:40:27 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "2027 can everything fue globos ignorada oro see you",
+   "titulo": "\"You can see everything\" fue ignorada por los Globos de Oro 2027",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/cine/premios-globos-de-oro/you-can-see-everything-fue-ignorada-por-los-globos-de-oro-2027/2026-12-07/104923.html",
+   "publicado": "Mon, 07 Dec 2026 10:49:23 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "asistira boric ceremonia confidencial contraste judia kast moneda",
+   "titulo": "[Confidencial] Kast asistirá a ceremonia judía en La Moneda (y el contraste con Boric)",
+   "medio": "Ex-Ante",
+   "url": "https://www.ex-ante.cl/politica/kast-januca-la-moneda-contraste-boric/",
+   "publicado": "Sun, 06 Dec 2026 23:40:00 +0000",
+   "origen": "exante",
+   "origenes": [
+    "exante"
+   ],
+   "areas": [],
+   "medios": [
+    "Ex-Ante"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "157 agregado buffett dejar fortuna hijos ignacia mil millones munita quiso valor warren",
+   "titulo": "[Valor Agregado] US$157 mil millones: la fortuna que Warren Buffett no quiso dejar a sus hijos. Por Ignacia Munita",
+   "medio": "Ex-Ante",
+   "url": "https://www.ex-ante.cl/valor-agregado/warren-buffett-fortuna-sus-hijos/",
+   "publicado": "Sun, 06 Dec 2026 23:20:39 +0000",
+   "origen": "exante",
+   "origenes": [
+    "exante"
+   ],
+   "areas": [],
+   "medios": [
+    "Ex-Ante"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "8220 8220 8221 8221 completamente critica economica enfoque franco gestion gobierno largo parisi plazo reprobado",
+   "titulo": "&#8220;Completamente reprobado&#8221;: Franco Parisi critica enfoque de &#8220;largo plazo&#8221; de la gestión económica del Gobierno",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/07/completamente-reprobado-franco-parisi-critica-enfoque-de-largo-plazo-de-la-gestion-economica-del-gobierno/",
+   "publicado": "Mon, 07 Dec 2026 15:01:18 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "8220 8221 analistas beneficiado cambio evaluan gabinete ministro poduje presion principal quiroz salida",
+   "titulo": "&#8220;El principal beneficiado es el ministro Quiroz&#8221;: analistas evalúan salida de Poduje y presión por cambio de gabinete",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/el-principal-beneficiado-es-el-ministro-quiroz-analistas-evaluan-salida-de-poduje-y-presion-por-cambio-de-gabinete/",
+   "publicado": "Sun, 06 Dec 2026 21:04:38 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "8220 8221 eres gigante irrito lincolao mensaje moneda poduje",
+   "titulo": "&#8220;Eres un gigante&#8221;: El mensaje de Lincolao a Poduje que irritó a La Moneda",
+   "medio": "Ex-Ante",
+   "url": "https://www.ex-ante.cl/politica/mensaje-lincolao-poduje-irrito-moneda/",
+   "publicado": "Mon, 07 Dec 2026 15:55:30 +0000",
+   "origen": "exante",
+   "origenes": [
+    "exante"
+   ],
+   "areas": [],
+   "medios": [
+    "Ex-Ante"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "8220 8221 acusa aprendizaje balance condenas crisis deslealtad fernando filtraciones hay ministro rabat realiza rebaja",
+   "titulo": "&#8220;Hay un aprendizaje&#8221;: Ministro Fernando Rabat realiza balance tras crisis por rebaja de condenas y acusa deslealtad por filtraciones",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/hay-un-aprendizaje-ministro-fernando-rabat-realiza-balance-tras-crisis-por-rebaja-de-condenas-y-acusa-deslealtad-por-filtraciones/",
+   "publicado": "Sun, 06 Dec 2026 14:14:16 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "acuerdo anticipan copa cupo daniel duelo entre falta garnero libertad libertadores paraguay",
+   "titulo": "A falta del duelo por el cupo a la Copa Libertadores con la UC: en Paraguay anticipan acuerdo entre Daniel Garnero y Libertad",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/a-falta-del-duelo-por-el-cupo-a-la-copa-libertadores-con-la-uc-en-paraguay-anticipan-acuerdo-entre-daniel-garnero-y-libertad/",
+   "publicado": "Mon, 07 Dec 2026 14:37:15 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "ahi boric constitucion nuevo viene",
+   "titulo": "Ahí viene Boric de nuevo con la Constitución",
+   "medio": "Ex-Ante",
+   "url": "https://www.ex-ante.cl/opinion/boric-constitucion-munoz-riveros/",
+   "publicado": "Sun, 06 Dec 2026 23:30:32 +0000",
+   "origen": "exante",
+   "origenes": [
+    "exante"
+   ],
+   "areas": [],
+   "medios": [
+    "Ex-Ante"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "agencias alianza anos apunta chile como destinos estrella europeos mundial proximos uno viajes",
+   "titulo": "Alianza Mundial de Agencias de Viajes apunta a Chile como uno de los destinos “estrella de los europeos para los próximos años”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/alianza-mundial-de-agencias-de-viajes-apunta-a-chile-como-uno-de-los-destinos-estrella-de-los-europeos-para-los-proximos-anos/",
+   "publicado": "Mon, 07 Dec 2026 14:59:46 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "andres buena distribucion energia exministro noticia rebolledo reforma segmento",
+   "titulo": "Andrés Rebolledo, exministro de Energía: “Es buena noticia la reforma al segmento de distribución”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/andres-rebolledo-exministro-de-energia-es-buena-noticia-la-reforma-al-segmento-de-distribucion/",
+   "publicado": "Mon, 07 Dec 2026 10:00:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "algo amplio apunta arrau cambiando carabinero detalla imputado ingenuo muerte prontuario sistema tenemos",
+   "titulo": "Arrau detalla amplio prontuario del imputado por muerte de carabinero y apunta a “un sistema algo ingenuo y que tenemos que ir cambiando”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/arrau-detalla-amplio-prontuario-del-imputado-por-muerte-de-carabinero-y-apunta-a-un-sistema-algo-ingenuo-y-que-tenemos-que-ir-cambiando/",
+   "publicado": "Mon, 07 Dec 2026 13:15:33 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "abierto asegura australia bicampeon corona dos joaquin major niemann torneos",
+   "titulo": "Asegura dos torneos Major: Joaquín Niemann se corona bicampeón del Abierto de Australia",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/asegura-dos-torneos-major-joaquin-niemann-se-corona-bicampeon-del-abierto-de-australia/",
+   "publicado": "Sun, 06 Dec 2026 12:28:12 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": null
+  },
+  {
+   "clave": "asi diciembre disponible esta este funciona lunes metro red red toda",
+   "titulo": "Así funciona la red de Metro este lunes 7 de diciembre: toda la red está disponible",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/servicios/noticia/asi-funciona-la-red-de-metro-este-lunes-7-de-diciembre-toda-la-red-esta-disponible/",
+   "publicado": "Mon, 07 Dec 2026 09:01:10 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "ano audiencia contra jorge juicio marzo oral posterga preparacion proximo valdivia",
+   "titulo": "Audiencia de preparación del juicio oral en contra de Jorge Valdivia se posterga para marzo del próximo año",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/audiencia-de-preparacion-del-juicio-oral-en-contra-de-jorge-valdivia-se-posterga-para-marzo-del-proximo-ano/",
+   "publicado": "Mon, 07 Dec 2026 14:17:53 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "Justicia aplazó preparación del juicio oral contra Jorge Valdivia por delitos sexuales"
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "2026 anuncia apoyo bancoestado cine fondo ganadores",
+   "titulo": "BancoEstado anuncia a los ganadores del Fondo de Apoyo al Cine 2026",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/culto/noticia/bancoestado-anuncia-a-los-ganadores-del-fondo-de-apoyo-al-cine-2026/",
+   "publicado": "Mon, 07 Dec 2026 12:55:42 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "2025 bajo barometro cae chilena economia enero mas nivel noviembre unab",
+   "titulo": "Barómetro Unab: economía chilena en noviembre cae a su nivel más bajo desde enero de 2025",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/barometro-unab-economia-chilena-en-noviembre-cae-a-su-nivel-mas-bajo-desde-enero-de-2025/",
+   "publicado": "Mon, 07 Dec 2026 10:00:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "anota atentos baja bolsa decision leve mercados santiago tasas",
+   "titulo": "Bolsa de Santiago anota leve baja con los mercados atentos a decisión de tasas en EE.UU.",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/bolsa-de-santiago-anota-leve-baja-con-los-mercados-atentos-a-decision-de-tasas-e-eeuu/",
+   "publicado": "Mon, 07 Dec 2026 16:14:47 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "asfixiar ataque busca critica energetico golpea infraestructura masivo ruso sistema ucraniana",
+   "titulo": "Busca asfixiar el sistema energético: masivo ataque ruso golpea infraestructura crítica ucraniana",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/07/busca-asfixiar-el-sistema-energetico-masivo-ataque-ruso-golpea-infraestructura-critica-ucraniana/",
+   "publicado": "Mon, 07 Dec 2026 15:28:48 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "cada cadem chilenos cierra contra criteria diez kast poduje rabat semana siete",
+   "titulo": "Cadem y Criteria: Kast cierra la semana de Poduje y Rabat con siete de cada diez chilenos en contra",
+   "medio": "Interferencia",
+   "url": "https://interferencia.cl/articulos/cadem-y-criteria-kast-cierra-la-semana-de-poduje-y-rabat-con-siete-de-cada-diez-chilenos",
+   "publicado": "Mon, 07 Dec 2026 06:00:00 -0300",
+   "origen": "interferencia",
+   "origenes": [
+    "interferencia"
+   ],
+   "areas": [],
+   "medios": [
+    "Interferencia"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "alcanza ano aqui cadem chile encuesta evaluacion lea nota",
+   "titulo": "Cadem: evaluación del año para Chile alcanza una nota de 3,0 (Lea aquí la encuesta)",
+   "medio": "Ex-Ante",
+   "url": "https://www.ex-ante.cl/politica/cadem-nota-30-ano-2026-chile/",
+   "publicado": "Sun, 06 Dec 2026 23:15:04 +0000",
+   "origen": "exante",
+   "origenes": [
+    "exante"
+   ],
+   "areas": [],
+   "medios": [
+    "Ex-Ante"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "bernardo carabineros detiene lapiz pistola san sujeto",
+   "titulo": "Carabineros detiene a sujeto con un lápiz-pistola en San Bernardo",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/carabineros-detiene-a-sujeto-con-un-lapiz-pistola-en-san-bernardo/",
+   "publicado": "Mon, 07 Dec 2026 13:25:19 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "armas carabineros detiene maullin sujetos tres",
+   "titulo": "Carabineros detiene a tres sujetos con armas en Maullín",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/carabineros-detiene-a-tres-sujetos-con-armas-en-maullin/",
+   "publicado": "Mon, 07 Dec 2026 12:54:44 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "caravana chillan coca cola este horario lunes navidena recorrido revisa",
+   "titulo": "Caravana Navideña Coca Cola en Chillán: revisa el horario y recorrido para este lunes",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/servicios/noticia/caravana-navidena-coca-cola-en-chillan-revisa-el-horario-y-recorrido-para-este-lunes/",
+   "publicado": "Mon, 07 Dec 2026 15:00:10 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "abre alianza araya caso continuidad debate democratico duda entre firmas pone ppd socialismo",
+   "titulo": "Caso Firmas: Araya pone en duda continuidad de alianza entre el PPD y el PS y abre debate en el Socialismo Democrático",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/caso-firmas-araya-pone-en-duda-continuidad-de-alianza-entre-el-ppd-y-el-ps-y-abre-debate-en-el-socialismo-democratico/",
+   "publicado": "Mon, 07 Dec 2026 09:00:01 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "autos brasil chile colombia cual enchufables menos razon uruguay vende",
+   "titulo": "Chile vende menos autos enchufables que Brasil, Colombia y Uruguay, ¿Cuál es la razón?",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/chile-vende-menos-autos-enchufables-que-brasil-colombia-y-uruguay-cual-es-la-razon/",
+   "publicado": "Mon, 07 Dec 2026 14:12:14 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "cancer cientificos combate compuesto geneticamente modificaron produzca tabaco",
+   "titulo": "Científicos modificaron genéticamente el tabaco para que produzca un compuesto que combate el cáncer",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/tendencias/noticia/cientificos-modificaron-geneticamente-el-tabaco-para-que-produzca-un-compuesto-que-combate-el-cancer/",
+   "publicado": "Mon, 07 Dec 2026 09:02:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "beneficio comienza como electrico postulacion solicitar subsidio",
+   "titulo": "Comienza la postulación al Subsidio Eléctrico: ¿Cómo solicitar el beneficio?",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/servicios/noticia/comienza-la-postulacion-al-subsidio-electrico-como-solicitar-el-beneficio/",
+   "publicado": "Mon, 07 Dec 2026 12:59:40 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "amantes cine como funciona letterboxd red social",
+   "titulo": "Cómo funciona Letterboxd, la red social para amantes del cine",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/tendencias/noticia/como-funciona-letterboxd-la-red-social-para-amantes-del-cine/",
+   "publicado": "Mon, 07 Dec 2026 16:17:20 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "banda desarticulan entre figura kylian madrid mbappe objetivos planeaba real secuestrar",
+   "titulo": "Con Kylian Mbappé entre sus objetivos: desarticulan a una banda que planeaba secuestrar a la figura del Real Madrid",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/con-kylian-mbappe-entre-sus-objetivos-detienen-a-seis-jovenes-de-red-criminal-que-era-dirigida-desde-la-prision-en-francia/",
+   "publicado": "Mon, 07 Dec 2026 13:32:53 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "carey especial feliciano jose mariah markle meghan musica navidad presenta",
+   "titulo": "Con música de Mariah Carey y José Feliciano: Meghan Markle presenta un especial de Navidad",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/con-musica-de-mariah-carey-y-jose-feliciano-meghan-markle-presenta-un/2026-12-07/061750.html",
+   "publicado": "Mon, 07 Dec 2026 06:17:50 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "arrollar baleado bus carabineros cocaina conductor dio intentar narcotest piernas portaba positivo",
+   "titulo": "Conductor de bus baleado en las piernas tras intentar arrollar a carabineros portaba cocaína y dio positivo en narcotest",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/conductor-de-bus-baleado-en-las-piernas-tras-intentar-arrollar-a-carabineros-portaba-cocaina-y-dio-positivo-en-narcotest/",
+   "publicado": "Mon, 07 Dec 2026 14:04:49 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "atropellar bajo baleado bus carabineros conductor efectos estado habria intentar psicotropicos red",
+   "titulo": "Conductor de bus RED es baleado tras intentar atropellar a Carabineros: habría estado bajo los efectos de psicotrópicos",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/conductor-de-bus-red-es-baleado-tras-intentar-atropellar-a-carabineros-habria-estado-bajo-los-efectos-de-psicotropicos/",
+   "publicado": "Mon, 07 Dec 2026 09:00:41 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "8220 8221 centro chile conferencia frente geopolitica gravedad lugar mundial nuevo pacifico repensar",
+   "titulo": "Conferencia del Pacífico: repensar el lugar de Chile frente al nuevo &#8220;centro de gravedad&#8221; de la geopolítica mundial",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/conferencia-del-pacifico-repensar-el-lugar-de-chile-frente-al-nuevo-centro-de-gravedad-de-la-geopolitica-mundial/",
+   "publicado": "Sun, 06 Dec 2026 12:12:30 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": null
+  },
+  {
+   "clave": "capelli cony medusa mexico picadura susto vivio",
+   "titulo": "Cony Capelli vivió un susto en México por una picadura de medusa",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/cony-capelli-vivio-un-susto-en-mexico-por-una-picadura-de-medusa/2026-12-06/130400.html",
+   "publicado": "Sun, 06 Dec 2026 13:04:00 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "acuerdos climatica cop31 crisis fragiles global",
+   "titulo": "COP31: acuerdos frágiles para una crisis climática global",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/educacion/noticia/cop31-acuerdos-fragiles-para-una-crisis-climatica-global/",
+   "publicado": "Mon, 07 Dec 2026 12:36:06 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "anuales avisos caidas completan crisis laboral laborales meses",
+   "titulo": "Crisis laboral: avisos laborales completan 13 meses de caídas anuales",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/crisis-laboral-avisos-laborales-completan-13-meses-de-caidas-anuales/",
+   "publicado": "Mon, 07 Dec 2026 14:29:51 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "adelgazar cuando deja ejercicio hacer obligacion ser",
+   "titulo": "Cuando hacer ejercicio deja de ser una obligación para adelgazar",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/paula/noticia/cuando-hacer-ejercicio-deja-de-ser-una-obligacion-para-adelgazar/",
+   "publicado": "Mon, 07 Dec 2026 16:05:47 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "babymetal cumbre fernandez ignacia metalera reunio",
+   "titulo": "Cumbre metalera: Ignacia Fernández se reunió con Babymetal",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/musica/cumbre-metalera-ignacia-fernandez-se-reunio-con-babymetal/2026-12-07/120658.html",
+   "publicado": "Mon, 07 Dec 2026 12:06:58 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "abreviado caso confirma defensa fiscalia guerra hermosilla llegar manuel negociaciones procedimiento",
+   "titulo": "Defensa de Hermosilla confirma negociaciones con la Fiscalía para llegar a un procedimiento abreviado en caso de Manuel Guerra",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/defensa-de-hermosilla-confirma-negociaciones-con-la-fiscalia-para-llegar-a-abreviado-en-arista-vinculada-a-manuel-guerra/",
+   "publicado": "Mon, 07 Dec 2026 13:30:56 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "frenos innovacion laboratorio paciente retrasan salud",
+   "titulo": "Del laboratorio al paciente: los frenos que retrasan la innovación en salud",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/educacion/noticia/del-laboratorio-al-paciente-los-frenos-que-retrasan-la-innovacion-en-salud/",
+   "publicado": "Mon, 07 Dec 2026 11:34:08 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "agua bronces delegacion descarta incidente minero presidencial racionamiento",
+   "titulo": "Delegación Presidencial descarta racionamiento de agua en la RM tras incidente minero en Los Bronces",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/delegacion-presidencial-descarta-racionamiento-de-agua-en-la-rm-tras-incidente-minero-en-los-bronces/",
+   "publicado": "Sun, 06 Dec 2026 12:47:29 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": null
+  },
+  {
+   "clave": "derecho manganeso mapocho saber",
+   "titulo": "Derecho a saber: el manganeso en el Mapocho",
+   "medio": "CIPER",
+   "url": "https://www.ciperchile.cl/2026/12/06/derecho-a-saber-el-manganeso-en-el-mapocho/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=derecho-a-saber-el-manganeso-en-el-mapocho",
+   "publicado": "Sun, 06 Dec 2026 22:41:43 +0000",
+   "origen": "ciper",
+   "origenes": [
+    "ciper"
+   ],
+   "areas": [],
+   "medios": [
+    "CIPER"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "andres entrevista jaime longton mulet redaccion",
+   "titulo": "Desde la Redacción: entrevista a Jaime Mulet y a Andrés Longton",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/videos/noticia/desde-la-redaccion-entrevista-a-jaime-mulet-y-a-andres-longton/",
+   "publicado": "Mon, 07 Dec 2026 15:10:12 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "auto carabinero comisaria contra detenido dispara escapar quemarropa roba serena",
+   "titulo": "Detenido dispara a quemarropa contra carabinero en comisaría de La Serena y roba un auto para escapar",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/detenido-dispara-a-quemarropa-contra-carabinero-en-comisaria-de-la-serena-y-roba-un-auto-para-escapar/",
+   "publicado": "Mon, 07 Dec 2026 12:39:18 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "debate doctor fundadas hay hormonales ignorancia mucha opiniones rafael rios terapias",
+   "titulo": "Doctor Rafael Ríos y debate por terapias hormonales: “Hay mucha ignorancia y opiniones no fundadas”",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/doctor-rafael-rios-y-debate-por-terapias-hormonales-hay-mucha-ignorancia-y-opiniones-no-fundadas/",
+   "publicado": "Sun, 06 Dec 2026 18:25:17 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "dopamine estrena experiencia inmersiva inspirada land navidad",
+   "titulo": "Dopamine Land estrena una experiencia inmersiva inspirada en Navidad",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/finde/noticia/dopamine-land-estrena-una-experiencia-inmersiva-inspirada-en-navidad/",
+   "publicado": "Mon, 07 Dec 2026 09:00:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "8220 8221 antonio dueno entre esta expropiacion gallos invento medianoche montes san solucion terrenos",
+   "titulo": "Dueño de los terrenos de San Antonio: &#8220;Montes inventó esta solución de la expropiación entre gallos y medianoche&#8221;",
+   "medio": "Ex-Ante",
+   "url": "https://www.ex-ante.cl/nacional/habla-dueno-de-terrenos-san-antonio/",
+   "publicado": "Sun, 06 Dec 2026 23:04:51 +0000",
+   "origen": "exante",
+   "origenes": [
+    "exante"
+   ],
+   "areas": [],
+   "medios": [
+    "Ex-Ante"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "2026 atacama copiapo edr region",
+   "titulo": "EDR 2026 · Copiapó, Región de Atacama",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/sociales/noticia/edr-2026-copiapo-region-de-atacama/",
+   "publicado": "Mon, 07 Dec 2026 16:12:33 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "diabetes edulcorantes efectos evidencia microbiota peso",
+   "titulo": "Edulcorantes: la evidencia sobre sus efectos en el peso, la diabetes y la microbiota",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/tendencias/noticia/edulcorantes-la-evidencia-sobre-sus-efectos-en-el-peso-la-diabetes-y-la-microbiota/",
+   "publicado": "Mon, 07 Dec 2026 09:01:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "ataca bloqueo buque cisterna eludir frente gas intentar inutiliza licuado naval oman",
+   "titulo": "EE.UU. ataca e inutiliza buque cisterna de gas licuado frente a Omán por intentar eludir bloqueo naval",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/investigan-incidente-que-involucro-a-un-buque-cisterna-de-gas-licuado-frente-a-oman/",
+   "publicado": "Mon, 07 Dec 2026 02:46:11 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "cada capitalista china esta estado mas parece pero vez volviendo",
+   "titulo": "EE.UU. se parece cada vez más a China, pero no se está volviendo capitalista de Estado",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/opinion/noticia/eeuu-se-parece-cada-vez-mas-a-china-pero-no-se-esta-volviendo-capitalista-de-estado/",
+   "publicado": "Mon, 07 Dec 2026 10:00:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "alza cae dolar esperado ipc jornada marcada",
+   "titulo": "El dólar cae en jornada marcada por el alza del IPC por sobre lo esperado",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-7-de-diciembre-de-2026/",
+   "publicado": "Mon, 07 Dec 2026 12:34:57 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "actas avanzan consultores corfo giro hidrogeno proyectos relato verde vision",
+   "titulo": "El giro al relato, la visión de los consultores y los proyectos que avanzan: Las actas de Corfo por el hidrógeno verde",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/el-giro-al-relato-la-vision-de-los-consultores-y-los-proyectos-que-avanzan-las-actas-de-corfo-por-el-hidrogeno-verde/",
+   "publicado": "Mon, 07 Dec 2026 10:00:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "auxilio cecilio descenso desesperado estoy estoy grito mal mentalmente muy waterman",
+   "titulo": "El grito de auxilio de Cecilio Waterman tras el descenso: “Estoy muy mal mentalmente, estoy desesperado”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/el-grito-de-auxilio-de-cecilio-waterman-tras-el-descenso-estoy-muy-mal-mentalmente-estoy-desesperado/",
+   "publicado": "Mon, 07 Dec 2026 10:12:15 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "afirma agencia autorizo estados iran jamenei jefe negociaciones nuclear nucleares unidos",
+   "titulo": "El jefe de la agencia nuclear de Irán afirma que Jamenei no autorizó negociaciones nucleares con Estados Unidos",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/el-jefe-de-la-agencia-nuclear-de-iran-afirma-que-jamenei-no-autorizo-negociaciones-nucleares-con-estados-unidos/",
+   "publicado": "Mon, 07 Dec 2026 15:08:26 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "abierto australia conseguido ganar joaquin millonario niemann premio tour world",
+   "titulo": "El millonario premio conseguido por Joaquín Niemann por ganar el Abierto de Australia del DP World Tour",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/el-millonario-premio-conseguido-por-joaquin-niemann-por-ganar-el-abierto-de-australia-del-dp-world-tour/",
+   "publicado": "Mon, 07 Dec 2026 10:12:08 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "camino coalicion formar gobierno moneda sinuoso",
+   "titulo": "El sinuoso camino de La Moneda para formar una coalición de gobierno",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/el-sinuoso-camino-de-la-moneda-para-formar-una-coalicion-de-gobierno/",
+   "publicado": "Mon, 07 Dec 2026 09:00:01 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "abandonado antes joven maximiliano muerte persona pintana primera relato rosas semanas",
+   "titulo": "En primera persona: el relato de un joven abandonado en La Pintana semanas antes de la muerte de Maximiliano Rosas",
+   "medio": "Ex-Ante",
+   "url": "https://www.ex-ante.cl/nacional/relato-la-pintana-maximiliano-rosas/",
+   "publicado": "Sun, 06 Dec 2026 23:35:23 +0000",
+   "origen": "exante",
+   "origenes": [
+    "exante"
+   ],
+   "areas": [],
+   "medios": [
+    "Ex-Ante"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "900 city contra delitos descargos financieros informe league manchester mas paginas premier",
+   "titulo": "En un informe de más de 900 páginas: los descargos de la Premier League contra el Manchester City por delitos financieros",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/en-un-informe-de-mas-de-900-paginas-los-descargos-de-la-premier-league-contra-el-manchester-city-por-delitos-financieros/",
+   "publicado": "Mon, 07 Dec 2026 10:12:23 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "bombardeo caribe contra dos embarcacion estados muerte narcoterroristas reivindica supuestos unidos",
+   "titulo": "Estados Unidos reivindica la muerte de dos supuestos “narcoterroristas” en un bombardeo contra una embarcación en el Caribe",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/estados-unidos-reivindica-la-muerte-de-dos-supuestos-narcoterroristas-en-un-bombardeo-contra-una-embarcacion-en-el-caribe/",
+   "publicado": "Mon, 07 Dec 2026 08:21:51 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "anos comunico eva gomez hija madre muerte orgullo ser",
+   "titulo": "Eva Gómez comunicó la muerte de su madre a los 94 años: \"Que orgullo ser tu hija\"",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/eva-gomez-comunico-la-muerte-de-su-madre-a-los-94-anos-que-orgullo-ser/2026-12-07/091956.html",
+   "publicado": "Mon, 07 Dec 2026 09:19:56 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "eliminacion equidad exministras genero gobierno mujer piden programa reconsiderar",
+   "titulo": "Exministras de la Mujer piden al gobierno reconsiderar eliminación del programa de equidad de género",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/exministras-de-la-mujer-piden-al-gobierno-reconsiderar-eliminacion-del-programa-de-equidad-de-genero/",
+   "publicado": "Mon, 07 Dec 2026 15:08:45 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "ciertos codigos cordero disciplina ellos exministro gobiernos poduje salida tiene tienen uno ver",
+   "titulo": "Exministro Cordero por salida de Poduje: “Los gobiernos tienen ciertos códigos y uno de ellos tiene que ver con la disciplina”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/exministro-cordero-y-salida-de-poduje-los-gobiernos-tienen-ciertos-codigos-y-uno-de-ellos-tiene-que-ver-con-la-disciplina/",
+   "publicado": "Mon, 07 Dec 2026 12:17:40 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "alto antartica chilena concreta cumbre estacion expedicion instalacion mas meteorologica monte punto vinson",
+   "titulo": "Expedición chilena concreta instalación de estación meteorológica en el punto más alto de la Antártica, la cumbre del monte Vinson",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/expedicion-chilena-concreta-instalacion-de-estacion-meteorologica-en-el-punto-mas-alto-de-la-antartica-la-cumbre-del-monte-vinson/",
+   "publicado": "Mon, 07 Dec 2026 15:21:13 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "alerta apunta castillo creo cuestiona desbalance diseno exsubsecretario impacto oncologica produjo",
+   "titulo": "Exsubsecretario Castillo cuestiona impacto de la alerta oncológica y apunta a su diseño: “Creo que se produjo un desbalance”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/exsubsecretario-luis-castillo-cuestiona-impacto-de-la-alerta-oncologica-y-apunta-a-su-diseno-creo-que-se-produjo-un-desbalance/",
+   "publicado": "Mon, 07 Dec 2026 14:26:15 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "2026 candelabro cerro chilena dedicadas dos feria jornadas musica noche pulsar",
+   "titulo": "Feria Pulsar 2026 cerró la noche con Candelabro tras dos jornadas dedicadas a la música chilena",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/07/feria-pulsar-2026-cerro-la-noche-con-candelabro-tras-dos-jornadas-dedicadas-a-la-musica-chilena/",
+   "publicado": "Mon, 07 Dec 2026 13:15:28 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "alza buses congela era gobierno metro nos publico red tarifa transporte tren",
+   "titulo": "Gobierno congela tarifa de transporte público: alza era de $33 en buses RED, Metro y Tren Nos",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/07/gobierno-congela-tarifa-de-transporte-publico-alza-era-de-33-en-buses-red-metro-y-tren-nos/",
+   "publicado": "Mon, 07 Dec 2026 15:52:05 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "Gobierno oficializa el congelamiento de la tarifa adulto del transporte público en Santiago"
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "conocida defiende describir desempleo dichos dura gobierno hace ministro rau realidad todos",
+   "titulo": "Gobierno defiende dichos de Rau sobre desempleo: “Lo que hace el ministro es describir una realidad dura y que es conocida por todos”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/gobierno-defiende-dichos-de-rau-sobre-desempleo-lo-que-hace-el-ministro-es-describir-una-realidad-dura-y-que-es-conocida-por-todos/",
+   "publicado": "Mon, 07 Dec 2026 16:18:27 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "adulto congelamiento gobierno oficializa publico santiago tarifa transporte",
+   "titulo": "Gobierno oficializa el congelamiento de la tarifa adulto del transporte público en Santiago",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/gobierno-oficializa-el-congelamiento-de-la-tarifa-adulto-del-transporte-publico-en-santiago/",
+   "publicado": "Mon, 07 Dec 2026 15:06:50 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "Gobierno congela tarifa de transporte público: alza era de $33 en buses RED, Metro y Tren Nos"
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "500 ambicioso chilenos estudiara genetico genomas genomia han mas origen proyecto secuenciado",
+   "titulo": "Han secuenciado más de 500 genomas: qué es GenomIA, el ambicioso proyecto que estudiará el origen genético de los chilenos",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/educacion/noticia/han-secuenciado-mas-de-500-genomas-que-es-genomia-el-ambicioso-proyecto-que-estudiara-el-origen-genetico-de-los-chilenos/",
+   "publicado": "Mon, 07 Dec 2026 12:52:37 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "ascenso estrella globos inde navarrette nominada oro quien",
+   "titulo": "Inde Navarrette, quién es la estrella en ascenso nominada a los Globos de Oro",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/cine/premios/inde-navarrette-quien-es-la-estrella-en-ascenso-nominada-a-los-globos/2026-12-07/124610.html",
+   "publicado": "Mon, 07 Dec 2026 12:46:10 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "2026 acumulado afloja inflacion ipc noviembre",
+   "titulo": "Inflación no afloja: IPC de 0,6% en noviembre con un acumulado de 4,8% en 2026",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/07/inflacion-no-afloja-ipc-de-06-en-noviembre-con-un-acumulado-de-48-en-2026/",
+   "publicado": "Mon, 07 Dec 2026 12:05:49 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "ano anota anual esperado inflacion ipc mas mas mayor nivel noviembre nuevo sube",
+   "titulo": "IPC de noviembre sube más de lo esperado e inflación anual anota un nuevo mayor nivel en más de un año",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/ipc-noviembre-2026-inflacion-chile/",
+   "publicado": "Mon, 07 Dec 2026 11:08:09 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "diferencias eisenkot entre gobierno iran israel netanyahu",
+   "titulo": "Irán no ve diferencias entre un gobierno de Netanyahu o Eisenkot en Israel",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.cl/iran-no-ve-diferencias-entre-un-gobierno-de-netanyahu-o-eisenkot-en-israel/",
+   "publicado": "Mon, 07 Dec 2026 13:34:01 +0000",
+   "origen": "lanacion",
+   "origenes": [
+    "lanacion"
+   ],
+   "areas": [],
+   "medios": [
+    "La Nación"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "Israel: quién es Gadi Eisenkot, el exgeneral que anunció un nuevo gobierno y se encamina a reemplazar a Netanyahu"
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "deberian frente gobierno hezbola iran israel juntos libano subraya trabajar",
+   "titulo": "Irán subraya que el Gobierno de Líbano y Hezbolá “deberían trabajar juntos” frente Israel",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/iran-subraya-que-el-gobierno-de-libano-y-hezbola-deberian-trabajar-juntos-frente-israel/",
+   "publicado": "Mon, 07 Dec 2026 14:06:20 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "anuncia asesinado gaza haber hamas israel jefe militar",
+   "titulo": "Israel anuncia haber asesinado al jefe militar de Hamás en Gaza",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/israel-anuncia-haber-asesinado-al-jefe-militar-de-hamas-en-gaza/",
+   "publicado": "Sun, 06 Dec 2026 14:13:18 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "anuncio eisenkot encamina exgeneral gadi gobierno israel netanyahu nuevo quien reemplazar",
+   "titulo": "Israel: quién es Gadi Eisenkot, el exgeneral que anunció un nuevo gobierno y se encamina a reemplazar a Netanyahu",
+   "medio": "Ex-Ante",
+   "url": "https://www.ex-ante.cl/internacional/israel-eisenkot-reemplazar-netanyahu/",
+   "publicado": "Sun, 06 Dec 2026 23:25:28 +0000",
+   "origen": "exante",
+   "origenes": [
+    "exante"
+   ],
+   "areas": [],
+   "medios": [
+    "Ex-Ante"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "Irán no ve diferencias entre un gobierno de Netanyahu o Eisenkot en Israel"
+   ],
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "agenda busca cuestiona despido gobierno jose laboral libre luis sistema ugarte",
+   "titulo": "José Luis Ugarte cuestiona agenda laboral del Gobierno: “Lo que busca es un sistema de libre despido”",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/jose-luis-ugarte-cuestiona-agenda-laboral-del-gobierno-lo-que-busca-es-un-sistema-de-libre-despido/",
+   "publicado": "Sun, 06 Dec 2026 21:07:58 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "aplazo contra delitos jorge juicio justicia oral preparacion sexuales valdivia",
+   "titulo": "Justicia aplazó preparación del juicio oral contra Jorge Valdivia por delitos sexuales",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/jorge-valdivia/justicia-aplazo-preparacion-del-juicio-oral-contra-jorge-valdivia-por/2026-12-07/121915.html",
+   "publicado": "Mon, 07 Dec 2026 12:19:15 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "Audiencia de preparación del juicio oral en contra de Jorge Valdivia se posterga para marzo del próximo año"
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "kaiser lleva moneda poduje reparos salida",
+   "titulo": "Kaiser lleva sus reparos a La Moneda tras la salida de Poduje",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/videos/noticia/kaiser-lleva-sus-reparos-a-la-moneda-tras-la-salida-de-poduje/",
+   "publicado": "Mon, 07 Dec 2026 16:13:31 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "araujo elites esta estan herramientas kathya pais polarizacion polarizado usando",
+   "titulo": "Kathya Araujo: “¿El país está polarizado? No. Son las élites las que están usando las herramientas de polarización”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/kathya-araujo-el-pais-esta-polarizado-no-son-las-elites-las-que-estan-usando-las-herramientas-de-polarizacion/",
+   "publicado": "Sun, 06 Dec 2026 09:00:01 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": null
+  },
+  {
+   "clave": "atletico betis capitan esto historica madrid molestia nos pasar puede remontada",
+   "titulo": "La molestia del capitán del Atlético de Madrid tras la remontada histórica del Betis: “No nos puede pasar esto”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/la-molestia-del-capitan-del-atletico-de-madrid-tras-la-remontada-historica-del-betis-no-nos-puede-pasar-esto/",
+   "publicado": "Mon, 07 Dec 2026 11:14:37 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "cancion cantante dedicada estreno ironia leo noche respondio rey",
+   "titulo": "La Noche estrenó canción dedicada a Leo Rey: Cantante respondió con ironía",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/musica/musica-chilena/la-noche-estreno-cancion-dedicada-a-leo-rey-cantante-respondio-con/2026-12-07/122559.html",
+   "publicado": "Mon, 07 Dec 2026 12:25:59 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "adjudico carabineros contraloria cuestiona directos empresa filial mientras motorola nuevo pdi radios sistema tratos",
+   "titulo": "La PDI adjudicó a Motorola su nuevo sistema de radios, mientras la Contraloría cuestiona los tratos directos de Carabineros con una filial de la empresa",
+   "medio": "Interferencia",
+   "url": "https://interferencia.cl/articulos/la-pdi-adjudico-motorola-su-nuevo-sistema-de-radios-mientras-la-contraloria-cuestiona-los",
+   "publicado": "Sun, 06 Dec 2026 06:00:00 -0300",
+   "origen": "interferencia",
+   "origenes": [
+    "interferencia"
+   ],
+   "areas": [],
+   "medios": [
+    "Interferencia"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "antartico certificacion conservacionistas kril objeciones organizaciones pese pesqueria recibe sostenibilidad",
+   "titulo": "La pesquería de kril antártico recibe certificación de sostenibilidad pese a las objeciones de organizaciones conservacionistas",
+   "medio": "Interferencia",
+   "url": "https://interferencia.cl/articulos/la-pesqueria-de-kril-antartico-recibe-certificacion-de-sostenibilidad-pese-las-objeciones",
+   "publicado": "Sun, 06 Dec 2026 06:00:00 -0300",
+   "origen": "interferencia",
+   "origenes": [
+    "interferencia"
+   ],
+   "areas": [],
+   "medios": [
+    "Interferencia"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "esperar racionalidad",
+   "titulo": "La racionalidad de esperar",
+   "medio": "Ex-Ante",
+   "url": "https://www.ex-ante.cl/afteroffice/la-racionalidad-de-esperar-godoy/",
+   "publicado": "Mon, 07 Dec 2026 15:53:52 +0000",
+   "origen": "exante",
+   "origenes": [
+    "exante"
+   ],
+   "areas": [],
+   "medios": [
+    "Ex-Ante"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "ciberataque detectar energy mundial produccion solution suspende",
+   "titulo": "LG Energy Solution suspende producción mundial tras detectar ciberataque",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.cl/lg-energy-solution-suspende-produccion-mundial-tras-detectar-ciberataque/",
+   "publicado": "Mon, 07 Dec 2026 14:00:29 +0000",
+   "origen": "lanacion",
+   "origenes": [
+    "lanacion"
+   ],
+   "areas": [],
+   "medios": [
+    "La Nación"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "acuerdo chilenos conservadurismos lincolao openai revela",
+   "titulo": "Lo que el acuerdo de Lincolao con OpenAI revela sobre los conservadurismos chilenos",
+   "medio": "CIPER",
+   "url": "https://www.ciperchile.cl/2026/12/06/lo-que-el-acuerdo-de-lincolao-con-openai-revela-sobre-los-conservadurismos-chilenos/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lo-que-el-acuerdo-de-lincolao-con-openai-revela-sobre-los-conservadurismos-chilenos",
+   "publicado": "Sun, 06 Dec 2026 22:19:52 +0000",
+   "origen": "ciper",
+   "origenes": [
+    "ciper"
+   ],
+   "areas": [],
+   "medios": [
+    "CIPER"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "autoridad capaz decision demostracion destaca dice fue impopular kast longton poduje sacar tomar",
+   "titulo": "Longton destaca que Kast fue capaz de tomar una decisión impopular al sacar a Poduje y dice: “Es una demostración de autoridad”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/longton-destaca-que-kast-fue-capaz-de-tomar-una-decision-impopular-al-sacar-a-poduje-y-dice-es-una-demostracion-de-autoridad/",
+   "publicado": "Mon, 07 Dec 2026 14:27:50 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "adolescentes autolesionarse como instaria investigacion looksmaxxing revela tiktok",
+   "titulo": "Looksmaxxing: investigación revela cómo TikTok instaría a los adolescentes a autolesionarse",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/looksmaxxing-investigacion-revela-como-tiktok-instaria-a-los-adolescentes-a-autolesionarse/",
+   "publicado": "Mon, 07 Dec 2026 13:00:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "cmf costos credito efectos hipotecario modifica pie preve propuesta vivienda",
+   "titulo": "Los efectos en el crédito hipotecario que prevé la CMF tras propuesta que modifica costos para el pie de una vivienda",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/los-efectos-en-el-credito-hipotecario-que-preve-la-cmf-tras-propuesta-que-modifica-costos-para-el-pie-de-una-vivienda/",
+   "publicado": "Mon, 07 Dec 2026 15:18:44 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "encuestas mueve plaza poder publica ritmo tiempos",
+   "titulo": "Los tiempos de la plaza pública: el poder no se mueve al ritmo de las encuestas",
+   "medio": "CIPER",
+   "url": "https://www.ciperchile.cl/2026/12/07/los-tiempos-de-la-plaza-publica-el-poder-no-se-mueve-al-ritmo-de-las-encuestas/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=los-tiempos-de-la-plaza-publica-el-poder-no-se-mueve-al-ritmo-de-las-encuestas",
+   "publicado": "Mon, 07 Dec 2026 15:37:05 +0000",
+   "origen": "ciper",
+   "origenes": [
+    "ciper"
+   ],
+   "areas": [],
+   "medios": [
+    "CIPER"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "8220 8221 bastante bellavista cordero delitos documentados estan hace luis tiempo",
+   "titulo": "Luis Cordero por delitos en Bellavista: &#8220;Están documentados hace bastante tiempo&#8221;",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.cl/luis-cordero-por-delitos-en-bellavista-estan-documentados-hace-bastante-tiempo/",
+   "publicado": "Mon, 07 Dec 2026 15:47:30 +0000",
+   "origen": "lanacion",
+   "origenes": [
+    "lanacion"
+   ],
+   "areas": [],
+   "medios": [
+    "La Nación"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "aguad clubes cuentas entendimiento finanzas jorge manual postulacion preocupacion rinde uauy",
+   "titulo": "Manual de entendimiento, preocupación por las finanzas y postulación de Aguad: Jorge Uauy rinde cuentas a los clubes",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/manual-de-entendimiento-preocupacion-por-las-finanzas-y-postulacion-de-aguad-jorge-uauy-rinde-cuentas-a-los-clubes/",
+   "publicado": "Mon, 07 Dec 2026 15:04:57 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "abogado bielorrusa defensa ficha guerra manuel mario refuerza representa trama vargas",
+   "titulo": "Manuel Guerra refuerza defensa y ficha a abogado que representa a Mario Vargas en la trama bielorrusa",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/manuel-guerra-refuerza-defensa-y-ficha-a-abogado-que-representa-a-mario-vargas-en-la-trama-bielorrusa/",
+   "publicado": "Mon, 07 Dec 2026 12:26:16 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "auditorias contable deudas dudas futuro ingresos mas menos partidos politicos revelaciones",
+   "titulo": "Menos ingresos, más deudas y dudas sobre futuro contable: las revelaciones de las auditorías a los partidos políticos",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/menos-ingresos-mas-deudas-y-dudas-sobre-futuro-contable-las-revelaciones-de-las-auditorias-a-los-partidos-politicos/",
+   "publicado": "Mon, 07 Dec 2026 12:31:26 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "2026 disco duende esta estrena magico navidad primer",
+   "titulo": "Mi Duende Mágico estrena su primer disco para esta Navidad 2026",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.cl/mi-duende-magico-estrena-su-primer-disco-para-esta-navidad-2026/",
+   "publicado": "Mon, 07 Dec 2026 15:32:37 +0000",
+   "origen": "lanacion",
+   "origenes": [
+    "lanacion"
+   ],
+   "areas": [],
+   "medios": [
+    "La Nación"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "adios cambio generacion han ido love mike progresivo resisten rock",
+   "titulo": "Mike Love y el progresivo adiós de la generación que cambio el rock: los que se han ido y los que resisten",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/culto/noticia/mike-love-y-el-progresivo-adios-de-la-generacion-que-cambio-el-rock-los-que-se-han-ido-y-los-que-resisten/",
+   "publicado": "Mon, 07 Dec 2026 09:00:01 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "admite cifra descarta desempleo ministro previo rau siga subiendo",
+   "titulo": "Ministro Rau admite que no previó un desempleo de 10% y no descarta que la cifra siga subiendo",
+   "medio": "Interferencia",
+   "url": "https://interferencia.cl/articulos/ministro-rau-admite-que-no-previo-un-desempleo-de-10-y-no-descarta-que-la-cifra-siga",
+   "publicado": "Mon, 07 Dec 2026 06:00:00 -0300",
+   "origen": "interferencia",
+   "origenes": [
+    "interferencia"
+   ],
+   "areas": [],
+   "medios": [
+    "Interferencia"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "alcanza alto anos consumo creditos dos mas morosidad nivel",
+   "titulo": "Morosidad de créditos de consumo alcanza su nivel más alto en dos años",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/07/morosidad-de-creditos-de-consumo-alcanza-su-nivel-mas-alto-en-dos-anos/",
+   "publicado": "Mon, 07 Dec 2026 15:26:29 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "Morosidad de las personas en créditos consumo con la banca ha subido este año a su mayor nivel desde 2024"
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "2024 ano banca consumo creditos este mayor morosidad nivel personas subido",
+   "titulo": "Morosidad de las personas en créditos consumo con la banca ha subido este año a su mayor nivel desde 2024",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/morosidad-de-las-personas-en-creditos-consumo-con-la-banca-ha-subido-este-ano-a-su-mayor-nivel-desde-2024/",
+   "publicado": "Mon, 07 Dec 2026 10:00:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "Morosidad de créditos de consumo alcanza su nivel más alto en dos años"
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "contra corresponde dialogo diego errores flores haber juez jugadores lanza mosa pero puede siempre",
+   "titulo": "Mosa se lanza contra el juez Diego Flores: “Errores puede haber siempre, pero el diálogo con los jugadores no corresponde”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/mosa-se-lanza-contra-diego-flores-errores-puede-haber-siempre-pero-el-dialogo-con-los-jugadores-no-corresponde/",
+   "publicado": "Mon, 07 Dec 2026 16:03:45 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "antesala atropellada muere mujer peregrinacion ruta vasquez",
+   "titulo": "Mujer muere atropellada en la Ruta 68 en la antesala de la peregrinación a Lo Vásquez",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.cl/mujer-muere-atropellada-en-la-ruta-68-en-la-antesala-de-la-peregrinacion-a-lo-vasquez/",
+   "publicado": "Mon, 07 Dec 2026 14:39:03 +0000",
+   "origen": "lanacion",
+   "origenes": [
+    "lanacion"
+   ],
+   "areas": [],
+   "medios": [
+    "La Nación"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "camara cual cumplan cumple espero hay llegada mejor mulet pactos pero posible presidencia problema uno",
+   "titulo": "Mulet y posible llegada a presidencia de la Cámara: “Espero que los pactos se cumplan, pero si no se cumple y hay uno mejor ¿Cuál es el problema?\"",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/mulet-y-posible-llegada-a-presidencia-de-la-camara-espero-que-los-pactos-se-cumplan-pero-si-no-se-cumple-y-hay-uno-mejor-cual-es-el-problema/",
+   "publicado": "Mon, 07 Dec 2026 13:18:55 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "costa mama melo meme pancho recordado recreo simon",
+   "titulo": "No y tu mamá: Pancho Melo recreó recordado meme con Simón de la Costa",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/no-y-tu-mama-pancho-melo-recreo-recordado-meme-con-simon-de-la-costa/2026-12-07/093554.html",
+   "publicado": "Mon, 07 Dec 2026 09:35:54 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "acceso anthropic debilidades descubrir hallazgos internet openai restringen seguridad",
+   "titulo": "OpenAI y Anthropic restringen acceso a sus hallazgos tras descubrir debilidades en la seguridad de Internet",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/tecnologia/noticia/openai-y-anthropic-restringen-acceso-a-sus-hallazgos-tras-descubrir-debilidades-en-la-seguridad-de-internet/",
+   "publicado": "Mon, 07 Dec 2026 13:16:01 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "2027 apunta elecciones gonzalez machado oposicion reactiva retorno venezolana",
+   "titulo": "Oposición venezolana se reactiva tras retorno de Machado y González y apunta a elecciones en 2027",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/oposicion-venezolana-se-reactiva-tras-retorno-de-machado-y-gonzalez-y-apunta-a-elecciones-en-2027/",
+   "publicado": "Mon, 07 Dec 2026 10:00:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "2026 acusada copihue diaz durante empujar oro pamela periodista pisar vestido",
+   "titulo": "Pamela Díaz es acusada de empujar y pisar el vestido de periodista durante el Copihue de Oro 2026",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.cl/pamela-diaz-es-acusada-de-empujar-y-pisar-el-vestido-de-periodista-durante-el-copihue-de-oro-2026/",
+   "publicado": "Mon, 07 Dec 2026 16:05:37 +0000",
+   "origen": "lanacion",
+   "origenes": [
+    "lanacion"
+   ],
+   "areas": [],
+   "medios": [
+    "La Nación"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "banda compuesta inadaptados panico somos totalmente",
+   "titulo": "Panico: “Somos una banda compuesta totalmente por inadaptados”",
+   "medio": "CIPER",
+   "url": "https://www.ciperchile.cl/2026/12/06/panico-somos-una-banda-compuesta-totalmente-por-inadaptados/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=panico-somos-una-banda-compuesta-totalmente-por-inadaptados",
+   "publicado": "Sun, 06 Dec 2026 21:53:36 +0000",
+   "origen": "ciper",
+   "origenes": [
+    "ciper"
+   ],
+   "areas": [],
+   "medios": [
+    "CIPER"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": "exclusiva de medio de investigación"
+  },
+  {
+   "clave": "2027 behemoth globo nominado oro pascal pedro",
+   "titulo": "Pedro Pascal es nominado al Globo de Oro 2027 por \"Behemoth!\"",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/cine/premios-globos-de-oro/pedro-pascal-es-nominado-al-globo-de-oro-2027-por-behemoth/2026-12-07/102025.html",
+   "publicado": "Mon, 07 Dec 2026 10:20:25 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "Pedro Pascal y Caballo Salvaje Nueve logran nominaciones a los Globos de Oro 2027"
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "2027 caballo globos logran nominaciones nueve oro pascal pedro salvaje",
+   "titulo": "Pedro Pascal y Caballo Salvaje Nueve logran nominaciones a los Globos de Oro 2027",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/culto/noticia/pedro-pascal-y-caballo-salvaje-nueve-logran-nominaciones-a-los-globos-de-oro-2027/",
+   "publicado": "Mon, 07 Dec 2026 13:34:13 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "mismo_tema": 1,
+   "relacionadas": [
+    "Pedro Pascal es nominado al Globo de Oro 2027 por \"Behemoth!\""
+   ],
+   "motivo_destaque": "mismo tema en 2 medios con titulares distintos"
+  },
+  {
+   "clave": "anuncian cierre este lunes martes peregrinacion ruta vasquez",
+   "titulo": "Peregrinación a Lo Vásquez: anuncian cierre de la Ruta 68 este lunes y martes",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/peregrinacion-a-lo-vasquez-anuncian-cierre-de-la-ruta-68-este-lunes-y-martes/",
+   "publicado": "Sun, 06 Dec 2026 13:04:59 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": null
+  },
+  {
+   "clave": "cartera defiende despide gestion minvu poduje presupuestaria reaparece remocion",
+   "titulo": "Poduje reaparece tras su remoción, defiende gestión presupuestaria del Minvu y se despide de la cartera",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/poduje-reaparece-tras-su-remocion-y-defiende-gestion-presupuestaria-del-minvu/",
+   "publicado": "Mon, 07 Dec 2026 13:06:12 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "album canciones chihuailaf contesse conversaciones elicura escenario llevan natalia poesia",
+   "titulo": "Poesía y canciones: Elicura Chihuailaf y Natalia Contesse llevan sus conversaciones desde el escenario a un álbum",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/poesia-y-canciones-elicura-chihuailaf-y-natalia-contesse-llevan-sus-conversaciones-desde-el-escenario-a-un-album/",
+   "publicado": "Sun, 06 Dec 2026 13:05:21 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": null
+  },
+  {
+   "clave": "condenado crimenes detiene dictadura ecuador excarabinero humanidad lesa policia",
+   "titulo": "Policía de Ecuador detiene a excarabinero condenado por crímenes de lesa humanidad en dictadura",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/policia-de-ecuador-detiene-a-excarabinero-condenado-por-crimenes-de-lesa-humanidad-en-dictadura/",
+   "publicado": "Sun, 06 Dec 2026 12:43:32 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": "2026-12-06",
+   "motivo_destaque": null
+  },
+  {
+   "clave": "ajustes asume cargo equipo gabinete hacienda jefa justicia primeros rabat",
+   "titulo": "Primeros ajustes en el equipo de Rabat: jefa de gabinete de Justicia asume cargo en Hacienda",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/primeros-ajustes-en-el-equipo-de-rabat-jefa-de-gabinete-de-justicia-asume-cargo-en-hacienda/",
+   "publicado": "Mon, 07 Dec 2026 13:44:39 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "alerta cuales enfermedad inflamatoria intestinal senales sintomas",
+   "titulo": "Qué es la enfermedad inflamatoria intestinal y cuáles son sus síntomas y señales de alerta",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/tendencias/noticia/que-es-la-enfermedad-inflamatoria-intestinal-y-cuales-son-sus-sintomas-y-senales-de-alerta/",
+   "publicado": "Mon, 07 Dec 2026 09:03:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "almuerzos cenas conoce donde empresas hacer libres puedes reservar santiago tenedores",
+   "titulo": "Qué hacer en Santiago: conoce los tenedores libres donde puedes reservar almuerzos y cenas de empresas",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.cl/que-hacer-en-santiago-conoce-los-tenedores-libres-donde-puedes-reservar-almuerzos-y-cenas-de-empresas/",
+   "publicado": "Mon, 07 Dec 2026 14:44:57 +0000",
+   "origen": "lanacion",
+   "origenes": [
+    "lanacion"
+   ],
+   "areas": [],
+   "medios": [
+    "La Nación"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "acusado blancura consejeros control drogas estar indh judicialmente personal pone quiroz test",
+   "titulo": "Quiroz le pone test de blancura a personal y a consejeros del INDH: control de drogas y no estar acusado judicialmente",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/quiroz-le-pone-test-de-blancura-a-personal-y-a-consejeros-del-indh-control-de-drogas-y-no-estar-acusado-judicialmente/",
+   "publicado": "Mon, 07 Dec 2026 09:00:01 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "8220 8221 bajar crecer cuando desempleo economia empezar empiece rau",
+   "titulo": "Rau: &#8220;El desempleo va a empezar a bajar cuando la economía empiece a crecer&#8221;",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/rau-el-desempleo-va-a-empezar-a-bajar-cuando-la-economia-empiece-a-crecer/",
+   "publicado": "Sun, 06 Dec 2026 16:24:18 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "alcance crucero entrega largo misiles nuevo paquete reino ucrania unido",
+   "titulo": "Reino Unido entrega a Ucrania un nuevo paquete de misiles de crucero de largo alcance",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/reino-unido-entrega-a-ucrania-un-nuevo-paquete-de-misiles-de-crucero-de-largo-alcance/",
+   "publicado": "Mon, 07 Dec 2026 16:01:21 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "cabo camilo camiones crimen detras esta fiscalia investiga jara quilicura robo trama",
+   "titulo": "Robo de camiones en Quilicura: la trama que investiga la Fiscalía que está detrás del crimen del cabo Camilo Jara",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/robo-de-camiones-en-quilicura-la-trama-que-investiga-la-fiscalia-que-esta-detras-del-crimen-del-cabo-camilo-jara/",
+   "publicado": "Mon, 07 Dec 2026 09:00:01 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "capital comenzarian cuando cuatro dias lluvia podria precipitaciones santiago tener",
+   "titulo": "Santiago podría tener hasta cuatro días de lluvia: cuándo comenzarían las precipitaciones en la capital",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/tendencias/noticia/santiago-podria-tener-hasta-cuatro-dias-de-lluvia-cuando-comenzarian-las-precipitaciones-en-la-capital/",
+   "publicado": "Mon, 07 Dec 2026 14:05:48 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "asi fue llevo ministerio plantitas poduje salida vivienda",
+   "titulo": "Se llevó hasta las plantitas: así fue la salida de Poduje del Ministerio de Vivienda",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/videos/noticia/se-llevo-hasta-las-plantitas-asi-fue-la-salida-de-poduje-del-ministerio-de-vivienda/",
+   "publicado": "Mon, 07 Dec 2026 15:56:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "conversaciones empresa fusionarse sola spacex terminaron tesla",
+   "titulo": "SpaceX y Tesla terminaron sus conversaciones para fusionarse en una sola empresa",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/spacex-y-tesla-terminaron-sus-conversaciones-para-fusionarse-en-una-sola-empresa/",
+   "publicado": "Mon, 07 Dec 2026 13:57:57 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "chile cobre comercial desacelera envios noviembre pero sube superavit valor",
+   "titulo": "Superávit comercial de Chile se desacelera en noviembre, pero valor de envíos de cobre sube",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/superavit-comercial-de-chile-se-desacelera-en-noviembre-pero-valor-de-envios-de-cobre-sube/",
+   "publicado": "Mon, 07 Dec 2026 13:19:46 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "abastecimiento comunas desiertos estallido experimentan perifericas profundizados social supermercados",
+   "titulo": "Supermercados en la RM: comunas periféricas experimentan “desiertos de abastecimiento” profundizados tras el estallido social",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/supermercados-en-la-rm-comunas-perifericas-experimentan-desiertos-de-abastecimiento-profundizados-tras-el-estallido-social/",
+   "publicado": "Mon, 07 Dec 2026 14:45:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "2026 campana cifra definitiva informo recaudada teleton",
+   "titulo": "Teletón informó la cifra definitiva recaudada en su campaña 2026",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/television/teleton/teleton-informo-la-cifra-definitiva-recaudada-en-su-campana-2026/2026-12-07/111554.html",
+   "publicado": "Mon, 07 Dec 2026 11:15:54 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "chile consulta diciembre epicentro hoy lunes magnitud temblor",
+   "titulo": "Temblor hoy, lunes 7 de diciembre en Chile: consulta epicentro y magnitud",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/servicios/noticia/temblor-hoy-lunes-7-de-diciembre-en-chile-consulta-epicentro-y-magnitud/",
+   "publicado": "Mon, 07 Dec 2026 13:24:48 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "330 compra letterboxd millones new the times york",
+   "titulo": "The New York Times compra Letterboxd por US$330 millones",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/tendencias/noticia/the-new-york-times-compra-letterboxd-por-us330-millones/",
+   "publicado": "Mon, 07 Dec 2026 13:36:36 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "ataque autor brasil busca celebracion deja dos durante heridos muertos policia seis tiroteo",
+   "titulo": "Tiroteo durante celebración en Brasil deja dos muertos y seis heridos: policía busca al autor del ataque",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/tiroteo-durante-fiesta-en-brasil-deja-dos-muertos-y-seis-heridos-policia-busca-al-autor-del-ataque/",
+   "publicado": "Mon, 07 Dec 2026 04:03:27 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "alarma": "muertos",
+   "motivo_destaque": "alarma: muertos (un solo medio por ahora)"
+  },
+  {
+   "clave": "2027 globos nominados oro todos",
+   "titulo": "Todos los nominados a los Globos de Oro 2027",
+   "medio": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/magazine/cine/premios-globos-de-oro/todos-los-nominados-a-los-globos-de-oro-2027/2026-12-07/100510.html",
+   "publicado": "Mon, 07 Dec 2026 10:05:10 -0300",
+   "origen": "cooperativa",
+   "origenes": [
+    "cooperativa"
+   ],
+   "areas": [],
+   "medios": [
+    "Cooperativa"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "000 acerca anotara inflacion noviembre nuevo record",
+   "titulo": "Tras inflación de noviembre la UF anotará nuevo récord y se acerca a los $42.000",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/tras-inflacion-de-noviembre-la-uf-anotara-nuevo-record-y-se-acerca-a-los-42000/",
+   "publicado": "Mon, 07 Dec 2026 14:27:50 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "cirugia gabinete insiste kast mayor necesidad oficialismo poduje salida",
+   "titulo": "Tras salida de Poduje: oficialismo insiste en necesidad de cirugía mayor en el gabinete de Kast",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/tras-salida-de-poduje-oficialismo-insiste-en-necesidad-de-cirugia-mayor-en-el-gabinete-de-kast/",
+   "publicado": "Mon, 07 Dec 2026 09:00:01 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "anticipa finales intercambio mil nuevo prisioneros rusia semana ucrania",
+   "titulo": "Ucrania anticipa para finales de semana el nuevo intercambio con Rusia de hasta mil prisioneros",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/ucrania-anticipa-para-finales-de-semana-el-nuevo-intercambio-con-rusia-de-hasta-mil-prisioneros/",
+   "publicado": "Mon, 07 Dec 2026 09:33:00 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "acceder banco como dias materiales postular reparaciones tarjeta ultimos vivienda",
+   "titulo": "Últimos días para postular a la Tarjeta Banco de Materiales: ¿Cómo acceder a reparaciones para la vivienda?",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/servicios/noticia/ultimos-dias-para-postular-a-la-tarjeta-banco-de-materiales-como-acceder-a-reparaciones-para-la-vivienda/",
+   "publicado": "Mon, 07 Dec 2026 16:14:01 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "chile decisivo digital hacia modernizacion paso",
+   "titulo": "Un paso decisivo hacia la modernización digital de Chile",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/opinion/noticia/un-paso-decisivo-hacia-la-modernizacion-digital-de-chile/",
+   "publicado": "Mon, 07 Dec 2026 14:40:34 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "maestras valientes",
+   "titulo": "Valientes maestras",
+   "medio": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/06/valientes-maestras/",
+   "publicado": "Sun, 06 Dec 2026 20:37:50 +0000",
+   "origen": "radiouchile",
+   "origenes": [
+    "radiouchile"
+   ],
+   "areas": [],
+   "medios": [
+    "Radio U. de Chile"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "alerta amarilla bate calor china frio mantiene mientras norte record shanghai video",
+   "titulo": "VIDEO: China mantiene la alerta amarilla por frío en el norte mientras Shanghái bate su récord de calor",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.cl/video-china-mantiene-la-alerta-amarilla-por-frio-en-el-norte-mientras-shanghai-bate-su-record-de-calor/",
+   "publicado": "Mon, 07 Dec 2026 15:17:49 +0000",
+   "origen": "lanacion",
+   "origenes": [
+    "lanacion"
+   ],
+   "areas": [],
+   "medios": [
+    "La Nación"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "anuncia cifras conocer dara este evita miercoles ministro nuevo poduje presentadas referirse vivienda vocero",
+   "titulo": "Vocero evita referirse a cifras presentadas por Poduje y anuncia que este miércoles se dará a conocer al nuevo ministro de Vivienda",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/vocero-evita-referirse-a-cifras-presentadas-por-poduje-y-anuncia-que-este-miercoles-se-dara-a-conocer-al-nuevo-ministro-de-vivienda/",
+   "publicado": "Mon, 07 Dec 2026 15:43:46 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "change facts the when",
+   "titulo": "When the facts change",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/opinion/noticia/when-the-facts-change/",
+   "publicado": "Mon, 07 Dec 2026 14:34:28 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  },
+  {
+   "clave": "altura creo critica diseno esta gobierno mucho ossandon poduje politico resultado salida ximena",
+   "titulo": "Ximena Ossandón critica diseño político del gobierno tras salida de Poduje: “Yo creo que a esta altura no ha resultado mucho”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/ximena-ossandon-critica-diseno-politico-del-gobierno-tras-salida-de-poduje-yo-creo-que-a-esta-altura-no-ha-resultado-mucho/",
+   "publicado": "Mon, 07 Dec 2026 13:11:29 +0000",
+   "origen": "latercera",
+   "origenes": [
+    "latercera"
+   ],
+   "areas": [],
+   "medios": [
+    "La Tercera"
+   ],
+   "repeticiones": 1,
+   "visto_antes": null,
+   "motivo_destaque": null
+  }
+ ]
+}
