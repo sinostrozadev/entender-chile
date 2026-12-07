@@ -1,0 +1,4 @@
+Variante 1 descartada: el texto central ocupaba demasiado ancho y la silueta de Paraguay no era suficientemente reconocible.
+Variante 2 descartada: el texto central invadía la franja inferior y la silueta de Paraguay no era suficientemente reconocible.
+Variante 3 descartada: repetía el problema de escala del texto y la forma del mapa de Paraguay.
+Variante 4 seleccionada como salida: mejor equilibrio entre mapas, textos y esquina inferior derecha.
