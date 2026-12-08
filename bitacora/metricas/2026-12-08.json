@@ -2,16 +2,25 @@
   "fecha": "2026-12-08",
   "canal": {
     "suscriptores": 64,
-    "vistas": 30945,
-    "videos": 253
+    "vistas": 31351,
+    "videos": 254
   },
   "videos": {
+    "iUa64eO1hyY": {
+      "titulo": "El dólar tocó 1.046 pesos: ¿intervendrías el mercado?",
+      "publicado": "2026-12-08",
+      "estado": "public",
+      "vistas": 23,
+      "meGusta": 0,
+      "comentarios": 0,
+      "durSeg": 48
+    },
     "3gbSN-WK1NQ": {
       "titulo": "Coquimbo: 632 millones y 11 detenidos en el Pirata Gate",
       "publicado": "2026-12-07",
       "estado": "public",
-      "vistas": 415,
-      "meGusta": 5,
+      "vistas": 531,
+      "meGusta": 7,
       "comentarios": 0,
       "durSeg": 52
     },
@@ -28,7 +37,7 @@
       "titulo": "Los tribunales ordenaron 3,88 billones en pensiones: ¿se pagaron?",
       "publicado": "2026-12-05",
       "estado": "public",
-      "vistas": 205,
+      "vistas": 204,
       "meGusta": 3,
       "comentarios": 0,
       "durSeg": 54
@@ -64,7 +73,7 @@
       "titulo": "Valparaíso se llama el Puerto Principal y la pelea es por otro muelle",
       "publicado": "2026-12-02",
       "estado": "public",
-      "vistas": 189,
+      "vistas": 190,
       "meGusta": 2,
       "comentarios": 0,
       "durSeg": 47
@@ -109,7 +118,7 @@
       "titulo": "El Danstar reabre la ruta a las Malvinas y Argentina responde",
       "publicado": "2026-11-27",
       "estado": "public",
-      "vistas": 311,
+      "vistas": 313,
       "meGusta": 5,
       "comentarios": 0,
       "durSeg": 52
@@ -131,15 +140,6 @@
       "meGusta": 0,
       "comentarios": 0,
       "durSeg": 621
-    },
-    "iUa64eO1hyY": {
-      "titulo": "El dólar tocó 1.046 pesos: ¿intervendrías el mercado?",
-      "publicado": "2026-11-26",
-      "estado": "private",
-      "vistas": 0,
-      "meGusta": 0,
-      "comentarios": 0,
-      "durSeg": 48
     },
     "ubKUVcQXzEY": {
       "titulo": "Si el Congreso no despacha el Presupuesto 2027, rige el del Presidente",
@@ -1450,7 +1450,7 @@
       "titulo": "Muere un trabajador en Minera Escondida mientras hacía mantención #Shorts",
       "publicado": "2026-09-23",
       "estado": "public",
-      "vistas": 499,
+      "vistas": 501,
       "meGusta": 3,
       "comentarios": 1,
       "durSeg": 42
@@ -2367,10 +2367,10 @@
   },
   "retencion": {
     "Dl6mmj8AosI": {
-      "vistas": 1106,
-      "minutos": 399,
-      "segProm": 36,
-      "pct": 68.2
+      "vistas": 1123,
+      "minutos": 393,
+      "segProm": 35,
+      "pct": 67.8
     },
     "GAwy9zuvgZE": {
       "vistas": 874,
@@ -2379,10 +2379,10 @@
       "pct": 69.2
     },
     "GsNAjyl1Lco": {
-      "vistas": 302,
-      "minutos": 236,
+      "vistas": 305,
+      "minutos": 237,
       "segProm": 81,
-      "pct": 156.5
+      "pct": 155.8
     },
     "b1psBJOt40A": {
       "vistas": 951,
@@ -2409,7 +2409,7 @@
       "pct": 91.3
     },
     "_G2hMsucN10": {
-      "vistas": 311,
+      "vistas": 313,
       "minutos": 85,
       "segProm": 31,
       "pct": 67.5
@@ -2450,11 +2450,17 @@
       "segProm": 22,
       "pct": 55.4
     },
-    "LhNqpfNJczk": {
+    "bQLYwZ13Okc": {
       "vistas": 185,
+      "minutos": 39,
+      "segProm": 28,
+      "pct": 52.8
+    },
+    "LhNqpfNJczk": {
+      "vistas": 188,
       "minutos": 38,
       "segProm": 28,
-      "pct": 60.4
+      "pct": 60
     },
     "qzn2RJefxic": {
       "vistas": 25,
@@ -2468,14 +2474,8 @@
       "segProm": 16,
       "pct": 35.5
     },
-    "bQLYwZ13Okc": {
-      "vistas": 116,
-      "minutos": 25,
-      "segProm": 29,
-      "pct": 53.9
-    },
     "9p1sid6wEBQ": {
-      "vistas": 83,
+      "vistas": 84,
       "minutos": 23,
       "segProm": 30,
       "pct": 57.4
@@ -2487,7 +2487,7 @@
       "pct": 58.1
     },
     "GJMefzqOaqk": {
-      "vistas": 6,
+      "vistas": 7,
       "minutos": 18,
       "segProm": 221,
       "pct": 37
@@ -2557,6 +2557,12 @@
       "minutos": 3,
       "segProm": 228,
       "pct": 65
+    },
+    "urpwED75he0": {
+      "vistas": 24,
+      "minutos": 3,
+      "segProm": 23,
+      "pct": 46.3
     },
     "KlCuWhf1q1Y": {
       "vistas": 16,
@@ -2637,7 +2643,7 @@
       "pct": 120.7
     },
     "ZcQBFi91C0s": {
-      "vistas": 3,
+      "vistas": 4,
       "minutos": 0,
       "segProm": 45,
       "pct": 104.9
@@ -2768,6 +2774,12 @@
       "segProm": 0,
       "pct": 0
     },
+    "JQNNaB8zNIs": {
+      "vistas": 4,
+      "minutos": 0,
+      "segProm": 0,
+      "pct": 0
+    },
     "PEnNy3SIQWo": {
       "vistas": 2,
       "minutos": 0,
@@ -2786,8 +2798,14 @@
       "segProm": 0,
       "pct": 0
     },
-    "JQNNaB8zNIs": {
-      "vistas": 2,
+    "DQl1ZQPx51o": {
+      "vistas": 1,
+      "minutos": 0,
+      "segProm": 0,
+      "pct": 0
+    },
+    "5GV3sHJxsQM": {
+      "vistas": 1,
       "minutos": 0,
       "segProm": 0,
       "pct": 0
@@ -2874,15 +2892,15 @@
   "fuentes": {
     "canal": {
       "SHORTS": {
-        "vistas": 6594,
-        "minutos": 1845
+        "vistas": 6703,
+        "minutos": 1867
       },
       "YT_SEARCH": {
-        "vistas": 374,
+        "vistas": 394,
         "minutos": 97
       },
       "SUBSCRIBER": {
-        "vistas": 88,
+        "vistas": 90,
         "minutos": 67
       },
       "RELATED_VIDEO": {
