@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=numeros-rojos-peru-bolivia
-pedido=contenido/urgente/PEDIDO-numeros-rojos-peru-bolivia.md
-hallazgo=contenido/urgente/numeros-rojos-peru-bolivia.md
-salida=contenido/caratulas/externos/numeros-rojos/2026-12-14-peru-bolivia.png
+slug=linea-punteada-tacna-arica
+pedido=contenido/urgente/PEDIDO-linea-punteada-tacna-arica.md
+hallazgo=contenido/urgente/linea-punteada-tacna-arica.md
+salida=contenido/caratulas/externos/linea-punteada/2026-12-20-tacna-arica.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-14T01:39:08Z
+emitido_utc=2026-12-14T06:17:50Z
