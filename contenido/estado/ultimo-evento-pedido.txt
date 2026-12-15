@@ -1,8 +1,8 @@
 flujo=pedido
-tarea=lectura
-slug=doc-youtube-2026-12
-pedido=contenido/urgente/PEDIDO-doc-youtube-2026-12.md
-hallazgo=contenido/urgente/doc-youtube-2026-12.md
-salida=contenido/referencia/youtube/2026-12-politicas.md
-prompt=prompts/doc-youtube.md
-emitido_utc=2026-12-15T03:16:41Z
+tarea=imagen
+slug=linea-punteada-huascar-d1
+pedido=contenido/urgente/PEDIDO-linea-punteada-huascar-d1.md
+hallazgo=contenido/urgente/linea-punteada-huascar-d1.md
+salida=contenido/caratulas/externos/linea-punteada/2026-12-15-huascar-d1.png
+prompt=prompts/imagen-caratula.md
+emitido_utc=2026-12-15T03:22:40Z
