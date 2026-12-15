@@ -16,3 +16,5 @@ line 1: "100 LAYERS" in bright yellow (#FFE23D) with thick black outline, very l
 line 2: "CAN IT ESCAPE?" in white with black outline, about half the size.
 No other text anywhere. Keep the lower-right corner (bottom 18%, right 25%) empty dark background (video duration badge goes there).
 High contrast, must be readable when shown at 160 px wide: one idea only (a ball trapped inside 100 rings).
+
+Reintento: 2026-12-15T08:44:43-03:00 (la imagen no llegó en la primera pasada)
