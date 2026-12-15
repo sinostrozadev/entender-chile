@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=numeros-rojos-bolivia-gas
-pedido=contenido/urgente/PEDIDO-numeros-rojos-bolivia-gas.md
-hallazgo=contenido/urgente/numeros-rojos-bolivia-gas.md
-salida=contenido/caratulas/externos/numeros-rojos/2026-12-15-bolivia-gas.png
+slug=linea-punteada-tacna-arica-mapa
+pedido=contenido/urgente/PEDIDO-linea-punteada-tacna-arica-mapa.md
+hallazgo=contenido/urgente/linea-punteada-tacna-arica-mapa.md
+salida=contenido/caratulas/externos/linea-punteada/2026-12-15-tacna-arica-mapa.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-15T03:07:03Z
+emitido_utc=2026-12-15T03:11:12Z
