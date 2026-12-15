@@ -1,8 +1,8 @@
 flujo=pedido
-tarea=imagen
-slug=linea-punteada-tacna-arica-mapa
-pedido=contenido/urgente/PEDIDO-linea-punteada-tacna-arica-mapa.md
-hallazgo=contenido/urgente/linea-punteada-tacna-arica-mapa.md
-salida=contenido/caratulas/externos/linea-punteada/2026-12-15-tacna-arica-mapa.png
-prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-15T03:11:12Z
+tarea=lectura
+slug=doc-youtube-2026-12
+pedido=contenido/urgente/PEDIDO-doc-youtube-2026-12.md
+hallazgo=contenido/urgente/doc-youtube-2026-12.md
+salida=contenido/referencia/youtube/2026-12-politicas.md
+prompt=prompts/doc-youtube.md
+emitido_utc=2026-12-15T03:16:41Z
