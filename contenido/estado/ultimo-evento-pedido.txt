@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=linea-punteada-huascar-d1
-pedido=contenido/urgente/PEDIDO-linea-punteada-huascar-d1.md
-hallazgo=contenido/urgente/linea-punteada-huascar-d1.md
-salida=contenido/caratulas/externos/linea-punteada/2026-12-15-huascar-d1.png
+slug=linea-punteada-huascar-d2
+pedido=contenido/urgente/PEDIDO-linea-punteada-huascar-d2.md
+hallazgo=contenido/urgente/linea-punteada-huascar-d2.md
+salida=contenido/caratulas/externos/linea-punteada/2026-12-15-huascar-d2.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-15T03:22:40Z
+emitido_utc=2026-12-15T03:23:01Z
