@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=numeros-rojos-mexico-peru-minimo
-pedido=contenido/urgente/PEDIDO-numeros-rojos-mexico-peru-minimo.md
-hallazgo=contenido/urgente/numeros-rojos-mexico-peru-minimo.md
-salida=contenido/caratulas/externos/numeros-rojos/2026-12-24-mexico-peru-minimo.png
+slug=linea-punteada-beagle-1978
+pedido=contenido/urgente/PEDIDO-linea-punteada-beagle-1978.md
+hallazgo=contenido/urgente/linea-punteada-beagle-1978.md
+salida=contenido/caratulas/externos/linea-punteada/2026-12-27-beagle-1978.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-18T03:56:50Z
+emitido_utc=2026-12-18T07:52:12Z
