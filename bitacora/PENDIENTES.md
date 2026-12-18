@@ -293,6 +293,18 @@ o Studio) si Santiago lo decide, y rehacer el guion con la lectura de GPT si lle
 
 ## PARA LA SESIÓN DE LA NOCHE (necesita secrets o rutinas)
 
+- [ ] **18-12: el cron de `metricas.yml` (06:30 Chile) no llegó a tiempo dos
+      días seguidos.** `bitacora/diaria/2026-12-17.md` y
+      `bitacora/diaria/2026-12-18.md` tuvieron que tocar
+      `bitacora/metricas/despertador.txt` a las 10:31 Chile porque
+      `bitacora/metricas/2026-12-17.json` y `2026-12-18.json` no existían
+      todavía. El botón a demanda (`.github/workflows/metricas.yml`,
+      comentario de cabecera) está pensado justo para esto y funcionó las dos
+      veces, así que no se perdió ningún dato. Pero si el cron de las 09:30
+      UTC sigue sin disparar, conviene mirar por qué (cuota de GitHub
+      Actions, el cron en sí) antes de que deje de ser una excepción. Dueño:
+      noche.
+
 - [ ] **14-11, AGUANTA: el render automático de la Clave de Codelco ya gastó
       sus tres reintentos antes de que llegue su fecha de producción.**
       Auditoría del 14-11 (`bitacora/2026-11-14-auditoria.md`).
