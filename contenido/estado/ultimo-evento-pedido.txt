@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=numeros-rojos-venezuela-peru-precios
-pedido=contenido/urgente/PEDIDO-numeros-rojos-venezuela-peru-precios.md
-hallazgo=contenido/urgente/numeros-rojos-venezuela-peru-precios.md
-salida=contenido/caratulas/externos/numeros-rojos/2026-12-27-venezuela-peru-precios.png
+slug=numeros-rojos-peru-colombia-deuda
+pedido=contenido/urgente/PEDIDO-numeros-rojos-peru-colombia-deuda.md
+hallazgo=contenido/urgente/numeros-rojos-peru-colombia-deuda.md
+salida=contenido/caratulas/externos/numeros-rojos/2026-12-24-peru-colombia-deuda.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-17T20:50:01Z
+emitido_utc=2026-12-18T03:35:09Z
