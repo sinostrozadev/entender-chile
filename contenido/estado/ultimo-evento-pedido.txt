@@ -1,0 +1,8 @@
+flujo=pedido
+tarea=imagen
+slug=numeros-rojos-mexico-peru-minimo-v2
+pedido=contenido/urgente/PEDIDO-numeros-rojos-mexico-peru-minimo-v2.md
+hallazgo=contenido/urgente/numeros-rojos-mexico-peru-minimo-v2.md
+salida=contenido/caratulas/externos/numeros-rojos/2026-12-24-mexico-peru-minimo-v2.png
+prompt=prompts/imagen-caratula.md
+emitido_utc=2026-12-18T07:54:07Z
