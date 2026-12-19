@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-exiliado-correr
-pedido=contenido/urgente/PEDIDO-ruptura-exiliado-correr.md
-hallazgo=contenido/urgente/ruptura-exiliado-correr.md
-salida=contenido/caratulas/externos/ruptura/2026-12-19-exiliado-correr.png
+slug=ruptura-exiliado-disparo
+pedido=contenido/urgente/PEDIDO-ruptura-exiliado-disparo.md
+hallazgo=contenido/urgente/ruptura-exiliado-disparo.md
+salida=contenido/caratulas/externos/ruptura/2026-12-19-exiliado-disparo.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-19T22:17:42Z
+emitido_utc=2026-12-19T22:41:28Z
