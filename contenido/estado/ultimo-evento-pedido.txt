@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-armas-una-mano
-pedido=contenido/urgente/PEDIDO-ruptura-armas-una-mano.md
-hallazgo=contenido/urgente/ruptura-armas-una-mano.md
-salida=contenido/caratulas/externos/ruptura/2026-12-19-armas-una-mano.png
+slug=ruptura-exiliado-correr-apuntando
+pedido=contenido/urgente/PEDIDO-ruptura-exiliado-correr-apuntando.md
+hallazgo=contenido/urgente/ruptura-exiliado-correr-apuntando.md
+salida=contenido/caratulas/externos/ruptura/2026-12-19-exiliado-correr-apuntando.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-19T22:49:03Z
+emitido_utc=2026-12-19T23:04:34Z
