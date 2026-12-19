@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=numeros-rojos-mexico-peru-minimo-v2
-pedido=contenido/urgente/PEDIDO-numeros-rojos-mexico-peru-minimo-v2.md
-hallazgo=contenido/urgente/numeros-rojos-mexico-peru-minimo-v2.md
-salida=contenido/caratulas/externos/numeros-rojos/2026-12-24-mexico-peru-minimo-v2.png
+slug=ruptura-exiliado-correr
+pedido=contenido/urgente/PEDIDO-ruptura-exiliado-correr.md
+hallazgo=contenido/urgente/ruptura-exiliado-correr.md
+salida=contenido/caratulas/externos/ruptura/2026-12-19-exiliado-correr.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-18T07:54:07Z
+emitido_utc=2026-12-19T22:17:42Z
