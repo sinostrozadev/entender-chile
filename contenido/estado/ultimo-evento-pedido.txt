@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-aldeanos-variantes
-pedido=contenido/urgente/PEDIDO-ruptura-aldeanos-variantes.md
-hallazgo=contenido/urgente/ruptura-aldeanos-variantes.md
-salida=contenido/caratulas/externos/ruptura/2026-12-20-vaciados-aldeanos-variantes.png
+slug=ruptura-exiliado-estados
+pedido=contenido/urgente/PEDIDO-ruptura-exiliado-estados.md
+hallazgo=contenido/urgente/ruptura-exiliado-estados.md
+salida=contenido/caratulas/externos/ruptura/2026-12-20-exiliado-golpe-caida-victoria.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-20T14:09:26Z
+emitido_utc=2026-12-20T14:16:53Z
