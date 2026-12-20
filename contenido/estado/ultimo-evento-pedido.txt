@@ -5,4 +5,4 @@ pedido=contenido/urgente/PEDIDO-ruptura-exiliado-correr-apuntando.md
 hallazgo=contenido/urgente/ruptura-exiliado-correr-apuntando.md
 salida=contenido/caratulas/externos/ruptura/2026-12-19-exiliado-correr-apuntando.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-19T23:24:23Z
+emitido_utc=2026-12-20T05:33:07Z
