@@ -1,270 +1,15 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "job": "512e38a3-6714-4fdd-b6bc-0a4a375117b3",
   "tipo": "channel_reach_basic_a1",
   "ventanaDias": 30,
-  "desde": "2026-11-19",
-  "hasta": "2026-12-19",
+  "desde": "2026-11-20",
+  "hasta": "2026-12-20",
   "videos": {
-    "--LejxdxVs0": {
-      "impresiones": 8,
-      "clics": 0,
-      "ctr": 0
-    },
     "-kH1IX1N0Gk": {
-      "impresiones": 24,
+      "impresiones": 23,
       "clics": 2,
-      "ctr": 8.33
-    },
-    "3PyF0uX9pn0": {
-      "impresiones": 5,
-      "clics": 0,
-      "ctr": 0
-    },
-    "4rbR0MXU5eU": {
-      "impresiones": 16,
-      "clics": 1,
-      "ctr": 6.25
-    },
-    "5GV3sHJxsQM": {
-      "impresiones": 13,
-      "clics": 0,
-      "ctr": 0
-    },
-    "5GyUYE2Goj8": {
-      "impresiones": 18,
-      "clics": 0,
-      "ctr": 0
-    },
-    "7lV_qn0ojp8": {
-      "impresiones": 95,
-      "clics": 0,
-      "ctr": 0
-    },
-    "8f54g69SpLI": {
-      "impresiones": 19,
-      "clics": 0,
-      "ctr": 0
-    },
-    "9Eb-1KD5BqE": {
-      "impresiones": 302,
-      "clics": 4,
-      "ctr": 1.32
-    },
-    "9vPNSG3rSoQ": {
-      "impresiones": 8,
-      "clics": 0,
-      "ctr": 0
-    },
-    "Aiu7KWgR900": {
-      "impresiones": 2,
-      "clics": 0,
-      "ctr": 0
-    },
-    "CvRf1NBm_cg": {
-      "impresiones": 3,
-      "clics": 0,
-      "ctr": 0
-    },
-    "CwM4pI30Wg4": {
-      "impresiones": 1,
-      "clics": 0,
-      "ctr": 0
-    },
-    "GAwy9zuvgZE": {
-      "impresiones": 11,
-      "clics": 0,
-      "ctr": 0
-    },
-    "GJMefzqOaqk": {
-      "impresiones": 31,
-      "clics": 8,
-      "ctr": 25.81
-    },
-    "HIEPv3KzCE4": {
-      "impresiones": 28,
-      "clics": 0,
-      "ctr": 0
-    },
-    "IwyAnmCh7oI": {
-      "impresiones": 202,
-      "clics": 1,
-      "ctr": 0.5
-    },
-    "JQNNaB8zNIs": {
-      "impresiones": 41,
-      "clics": 0,
-      "ctr": 0
-    },
-    "L1VjRH8XTno": {
-      "impresiones": 7,
-      "clics": 0,
-      "ctr": 0
-    },
-    "LiJfJjb0qjg": {
-      "impresiones": 70,
-      "clics": 0,
-      "ctr": 0
-    },
-    "MJYIoVRvkpc": {
-      "impresiones": 122,
-      "clics": 0,
-      "ctr": 0
-    },
-    "PzaH_21YAq8": {
-      "impresiones": 117,
-      "clics": 2,
-      "ctr": 1.71
-    },
-    "RGSENsGCBKA": {
-      "impresiones": 3,
-      "clics": 0,
-      "ctr": 0
-    },
-    "RgyxBISTZ9Y": {
-      "impresiones": 21,
-      "clics": 0,
-      "ctr": 0
-    },
-    "SzvOA3sxa04": {
-      "impresiones": 72,
-      "clics": 4,
-      "ctr": 5.56
-    },
-    "WgmtB5GYv88": {
-      "impresiones": 87,
-      "clics": 3,
-      "ctr": 3.45
-    },
-    "XD1nkL2B5Pc": {
-      "impresiones": 17,
-      "clics": 0,
-      "ctr": 0
-    },
-    "YarJ0NTw_EM": {
-      "impresiones": 6,
-      "clics": 1,
-      "ctr": 16.67
-    },
-    "Yoli64YxjuM": {
-      "impresiones": 13,
-      "clics": 0,
-      "ctr": 0
-    },
-    "Z3YHx4hd1YI": {
-      "impresiones": 8,
-      "clics": 0,
-      "ctr": 0
-    },
-    "ZTZdBZ88YmM": {
-      "impresiones": 11,
-      "clics": 0,
-      "ctr": 0
-    },
-    "ZkKQ-PnUyN0": {
-      "impresiones": 92,
-      "clics": 2,
-      "ctr": 2.17
-    },
-    "_ivLCorYqqg": {
-      "impresiones": 10,
-      "clics": 0,
-      "ctr": 0
-    },
-    "b1psBJOt40A": {
-      "impresiones": 3,
-      "clics": 0,
-      "ctr": 0
-    },
-    "cxeqV3WKGnI": {
-      "impresiones": 3,
-      "clics": 0,
-      "ctr": 0
-    },
-    "fLF9y7DIPFM": {
-      "impresiones": 6,
-      "clics": 0,
-      "ctr": 0
-    },
-    "h-1Zxh-rifE": {
-      "impresiones": 9,
-      "clics": 0,
-      "ctr": 0
-    },
-    "h8nSAnrlKeQ": {
-      "impresiones": 36,
-      "clics": 0,
-      "ctr": 0
-    },
-    "i0_MPdpnh48": {
-      "impresiones": 4,
-      "clics": 0,
-      "ctr": 0
-    },
-    "k_im76N_Is4": {
-      "impresiones": 7,
-      "clics": 0,
-      "ctr": 0
-    },
-    "lmww6uXgkH4": {
-      "impresiones": 13,
-      "clics": 0,
-      "ctr": 0
-    },
-    "nvG_C4evsL8": {
-      "impresiones": 269,
-      "clics": 1,
-      "ctr": 0.37
-    },
-    "oZ-gCKULOO0": {
-      "impresiones": 16,
-      "clics": 0,
-      "ctr": 0
-    },
-    "pGzRumCBjg0": {
-      "impresiones": 4,
-      "clics": 0,
-      "ctr": 0
-    },
-    "pP-MNExXLpg": {
-      "impresiones": 9,
-      "clics": 0,
-      "ctr": 0
-    },
-    "qzn2RJefxic": {
-      "impresiones": 77,
-      "clics": 4,
-      "ctr": 5.19
-    },
-    "rW75Krh-_JM": {
-      "impresiones": 4,
-      "clics": 0,
-      "ctr": 0
-    },
-    "sXrH9G7A6II": {
-      "impresiones": 7,
-      "clics": 0,
-      "ctr": 0
-    },
-    "uzbivsRi_cE": {
-      "impresiones": 56,
-      "clics": 2,
-      "ctr": 3.57
-    },
-    "x42q1499zPo": {
-      "impresiones": 80,
-      "clics": 0,
-      "ctr": 0
-    },
-    "xDofJVmO0rk": {
-      "impresiones": 4,
-      "clics": 0,
-      "ctr": 0
-    },
-    "zbMQDyBa3iI": {
-      "impresiones": 5,
-      "clics": 0,
-      "ctr": 0
+      "ctr": 8.7
     },
     "-phNJeYXTLA": {
       "impresiones": 6,
@@ -286,20 +31,70 @@
       "clics": 0,
       "ctr": 0
     },
+    "7lV_qn0ojp8": {
+      "impresiones": 91,
+      "clics": 0,
+      "ctr": 0
+    },
+    "8f54g69SpLI": {
+      "impresiones": 18,
+      "clics": 0,
+      "ctr": 0
+    },
+    "9Eb-1KD5BqE": {
+      "impresiones": 298,
+      "clics": 4,
+      "ctr": 1.34
+    },
     "9p1sid6wEBQ": {
       "impresiones": 95,
       "clics": 3,
       "ctr": 3.16
     },
+    "9vPNSG3rSoQ": {
+      "impresiones": 7,
+      "clics": 0,
+      "ctr": 0
+    },
+    "GAwy9zuvgZE": {
+      "impresiones": 9,
+      "clics": 0,
+      "ctr": 0
+    },
     "GsNAjyl1Lco": {
-      "impresiones": 317,
+      "impresiones": 324,
       "clics": 8,
-      "ctr": 2.52
+      "ctr": 2.47
+    },
+    "HIEPv3KzCE4": {
+      "impresiones": 25,
+      "clics": 0,
+      "ctr": 0
+    },
+    "IwyAnmCh7oI": {
+      "impresiones": 201,
+      "clics": 1,
+      "ctr": 0.5
     },
     "LhNqpfNJczk": {
       "impresiones": 229,
       "clics": 2,
       "ctr": 0.87
+    },
+    "LiJfJjb0qjg": {
+      "impresiones": 69,
+      "clics": 0,
+      "ctr": 0
+    },
+    "MJYIoVRvkpc": {
+      "impresiones": 121,
+      "clics": 0,
+      "ctr": 0
+    },
+    "PzaH_21YAq8": {
+      "impresiones": 116,
+      "clics": 2,
+      "ctr": 1.72
     },
     "Q3CeYDg-oik": {
       "impresiones": 27,
@@ -316,8 +111,28 @@
       "clics": 0,
       "ctr": 0
     },
+    "WgmtB5GYv88": {
+      "impresiones": 86,
+      "clics": 3,
+      "ctr": 3.49
+    },
+    "XD1nkL2B5Pc": {
+      "impresiones": 10,
+      "clics": 0,
+      "ctr": 0
+    },
     "YN6hhtlles4": {
       "impresiones": 5,
+      "clics": 0,
+      "ctr": 0
+    },
+    "Z3YHx4hd1YI": {
+      "impresiones": 6,
+      "clics": 0,
+      "ctr": 0
+    },
+    "ZTZdBZ88YmM": {
+      "impresiones": 11,
       "clics": 0,
       "ctr": 0
     },
@@ -326,10 +141,20 @@
       "clics": 0,
       "ctr": 0
     },
+    "ZkKQ-PnUyN0": {
+      "impresiones": 64,
+      "clics": 1,
+      "ctr": 1.56
+    },
     "_G2hMsucN10": {
       "impresiones": 171,
       "clics": 2,
       "ctr": 1.17
+    },
+    "_ivLCorYqqg": {
+      "impresiones": 8,
+      "clics": 0,
+      "ctr": 0
     },
     "bHwxoqomx-M": {
       "impresiones": 5,
@@ -346,6 +171,16 @@
       "clics": 0,
       "ctr": 0
     },
+    "h-1Zxh-rifE": {
+      "impresiones": 8,
+      "clics": 0,
+      "ctr": 0
+    },
+    "h8nSAnrlKeQ": {
+      "impresiones": 35,
+      "clics": 0,
+      "ctr": 0
+    },
     "jNTlJgWvPzs": {
       "impresiones": 69,
       "clics": 1,
@@ -356,13 +191,53 @@
       "clics": 0,
       "ctr": 0
     },
+    "nvG_C4evsL8": {
+      "impresiones": 266,
+      "clics": 1,
+      "ctr": 0.38
+    },
+    "oZ-gCKULOO0": {
+      "impresiones": 14,
+      "clics": 0,
+      "ctr": 0
+    },
+    "pP-MNExXLpg": {
+      "impresiones": 9,
+      "clics": 0,
+      "ctr": 0
+    },
+    "qzn2RJefxic": {
+      "impresiones": 80,
+      "clics": 5,
+      "ctr": 6.25
+    },
     "ubKUVcQXzEY": {
       "impresiones": 34,
       "clics": 0,
       "ctr": 0
     },
+    "uzbivsRi_cE": {
+      "impresiones": 59,
+      "clics": 2,
+      "ctr": 3.39
+    },
     "w8IPmwGoq3w": {
       "impresiones": 2,
+      "clics": 0,
+      "ctr": 0
+    },
+    "x42q1499zPo": {
+      "impresiones": 84,
+      "clics": 1,
+      "ctr": 1.19
+    },
+    "zbMQDyBa3iI": {
+      "impresiones": 4,
+      "clics": 0,
+      "ctr": 0
+    },
+    "5GV3sHJxsQM": {
+      "impresiones": 13,
       "clics": 0,
       "ctr": 0
     },
@@ -372,7 +247,7 @@
       "ctr": 50
     },
     "A2mhFpZpbzo": {
-      "impresiones": 18,
+      "impresiones": 20,
       "clics": 0,
       "ctr": 0
     },
@@ -391,13 +266,23 @@
       "clics": 0,
       "ctr": 0
     },
+    "RgyxBISTZ9Y": {
+      "impresiones": 20,
+      "clics": 0,
+      "ctr": 0
+    },
+    "SzvOA3sxa04": {
+      "impresiones": 60,
+      "clics": 4,
+      "ctr": 6.67
+    },
     "TR_Oy2yn2Cs": {
       "impresiones": 11,
       "clics": 0,
       "ctr": 0
     },
     "XVIxe4EJZbM": {
-      "impresiones": 5,
+      "impresiones": 6,
       "clics": 0,
       "ctr": 0
     },
@@ -422,9 +307,14 @@
       "ctr": 0
     },
     "iJvu555lINQ": {
-      "impresiones": 23,
+      "impresiones": 24,
       "clics": 1,
-      "ctr": 4.35
+      "ctr": 4.17
+    },
+    "lmww6uXgkH4": {
+      "impresiones": 11,
+      "clics": 0,
+      "ctr": 0
     },
     "o91xeQhkSv4": {
       "impresiones": 2,
@@ -491,6 +381,11 @@
       "clics": 0,
       "ctr": 0
     },
+    "5GyUYE2Goj8": {
+      "impresiones": 17,
+      "clics": 0,
+      "ctr": 0
+    },
     "5_XA1XDUUK0": {
       "impresiones": 6,
       "clics": 0,
@@ -541,6 +436,11 @@
       "clics": 0,
       "ctr": 0
     },
+    "CvRf1NBm_cg": {
+      "impresiones": 2,
+      "clics": 0,
+      "ctr": 0
+    },
     "FFKbSWzAq_g": {
       "impresiones": 12,
       "clics": 0,
@@ -556,6 +456,11 @@
       "clics": 0,
       "ctr": 0
     },
+    "GJMefzqOaqk": {
+      "impresiones": 30,
+      "clics": 7,
+      "ctr": 23.33
+    },
     "HnWm9lwFw8w": {
       "impresiones": 10,
       "clics": 2,
@@ -566,6 +471,11 @@
       "clics": 0,
       "ctr": 0
     },
+    "JQNNaB8zNIs": {
+      "impresiones": 41,
+      "clics": 0,
+      "ctr": 0
+    },
     "KCRdSC8uzz8": {
       "impresiones": 2,
       "clics": 0,
@@ -573,6 +483,11 @@
     },
     "KWY4GglxXOY": {
       "impresiones": 14,
+      "clics": 0,
+      "ctr": 0
+    },
+    "L1VjRH8XTno": {
+      "impresiones": 6,
       "clics": 0,
       "ctr": 0
     },
@@ -587,7 +502,7 @@
       "ctr": 0
     },
     "OttZ12KyBSk": {
-      "impresiones": 6,
+      "impresiones": 7,
       "clics": 0,
       "ctr": 0
     },
@@ -611,6 +526,11 @@
       "clics": 0,
       "ctr": 0
     },
+    "RGSENsGCBKA": {
+      "impresiones": 2,
+      "clics": 0,
+      "ctr": 0
+    },
     "RyX3hbdy_0Q": {
       "impresiones": 2,
       "clics": 0,
@@ -627,9 +547,9 @@
       "ctr": 0
     },
     "TeKnIIGAMUw": {
-      "impresiones": 3,
+      "impresiones": 5,
       "clics": 1,
-      "ctr": 33.33
+      "ctr": 20
     },
     "U__vg19xHW8": {
       "impresiones": 1,
@@ -661,6 +581,11 @@
       "clics": 0,
       "ctr": 0
     },
+    "Yoli64YxjuM": {
+      "impresiones": 11,
+      "clics": 0,
+      "ctr": 0
+    },
     "Yum6CV5gfwA": {
       "impresiones": 1,
       "clics": 0,
@@ -681,8 +606,18 @@
       "clics": 0,
       "ctr": 0
     },
+    "cxeqV3WKGnI": {
+      "impresiones": 2,
+      "clics": 0,
+      "ctr": 0
+    },
     "esc7Vm_376c": {
       "impresiones": 2,
+      "clics": 0,
+      "ctr": 0
+    },
+    "fLF9y7DIPFM": {
+      "impresiones": 5,
       "clics": 0,
       "ctr": 0
     },
@@ -721,12 +656,22 @@
       "clics": 0,
       "ctr": 0
     },
+    "pGzRumCBjg0": {
+      "impresiones": 2,
+      "clics": 0,
+      "ctr": 0
+    },
     "pKRdG6No6V4": {
       "impresiones": 6,
       "clics": 0,
       "ctr": 0
     },
     "ptxU3E0GKIo": {
+      "impresiones": 2,
+      "clics": 0,
+      "ctr": 0
+    },
+    "rW75Krh-_JM": {
       "impresiones": 2,
       "clics": 0,
       "ctr": 0
@@ -738,6 +683,11 @@
     },
     "sCdoxJs4Ea8": {
       "impresiones": 2,
+      "clics": 0,
+      "ctr": 0
+    },
+    "sXrH9G7A6II": {
+      "impresiones": 6,
       "clics": 0,
       "ctr": 0
     },
@@ -758,6 +708,11 @@
     },
     "wwjiSfQLZQE": {
       "impresiones": 8,
+      "clics": 0,
+      "ctr": 0
+    },
+    "xDofJVmO0rk": {
+      "impresiones": 3,
       "clics": 0,
       "ctr": 0
     },
@@ -782,7 +737,7 @@
       "ctr": 0
     },
     "QuLCkDcNvCQ": {
-      "impresiones": 4,
+      "impresiones": 5,
       "clics": 0,
       "ctr": 0
     },
@@ -797,7 +752,7 @@
       "ctr": 0
     },
     "s1STmc0QX-0": {
-      "impresiones": 11,
+      "impresiones": 12,
       "clics": 0,
       "ctr": 0
     },
@@ -808,6 +763,11 @@
     },
     "yLTQp_DFlvM": {
       "impresiones": 18,
+      "clics": 0,
+      "ctr": 0
+    },
+    "--LejxdxVs0": {
+      "impresiones": 6,
       "clics": 0,
       "ctr": 0
     },
@@ -836,6 +796,16 @@
       "clics": 0,
       "ctr": 0
     },
+    "3PyF0uX9pn0": {
+      "impresiones": 2,
+      "clics": 0,
+      "ctr": 0
+    },
+    "4rbR0MXU5eU": {
+      "impresiones": 11,
+      "clics": 0,
+      "ctr": 0
+    },
     "8utjNIbYeKk": {
       "impresiones": 307,
       "clics": 11,
@@ -843,6 +813,11 @@
     },
     "ANViULvfEjw": {
       "impresiones": 3,
+      "clics": 0,
+      "ctr": 0
+    },
+    "k_im76N_Is4": {
+      "impresiones": 5,
       "clics": 0,
       "ctr": 0
     },
@@ -857,9 +832,9 @@
       "ctr": 0
     },
     "3gbSN-WK1NQ": {
-      "impresiones": 178,
+      "impresiones": 182,
       "clics": 4,
-      "ctr": 2.25
+      "ctr": 2.2
     },
     "6coGSuvXcg0": {
       "impresiones": 3,
@@ -872,12 +847,17 @@
       "ctr": 0
     },
     "Dl6mmj8AosI": {
-      "impresiones": 149,
+      "impresiones": 156,
       "clics": 1,
-      "ctr": 0.67
+      "ctr": 0.64
     },
     "KlCuWhf1q1Y": {
       "impresiones": 39,
+      "clics": 0,
+      "ctr": 0
+    },
+    "YarJ0NTw_EM": {
+      "impresiones": 4,
       "clics": 0,
       "ctr": 0
     },
@@ -897,12 +877,12 @@
       "ctr": 1.37
     },
     "wAyLZTjA6Ek": {
-      "impresiones": 222,
+      "impresiones": 232,
       "clics": 2,
-      "ctr": 0.9
+      "ctr": 0.86
     },
     "DQl1ZQPx51o": {
-      "impresiones": 15,
+      "impresiones": 17,
       "clics": 0,
       "ctr": 0
     },
@@ -962,9 +942,9 @@
       "ctr": 0
     },
     "qMDeggHd3a0": {
-      "impresiones": 2662,
+      "impresiones": 2664,
       "clics": 43,
-      "ctr": 1.62
+      "ctr": 1.61
     },
     "xCeMIDevwsE": {
       "impresiones": 7,
@@ -983,6 +963,11 @@
     },
     "l9YcN5JMxDU": {
       "impresiones": 3,
+      "clics": 0,
+      "ctr": 0
+    },
+    "Aiu7KWgR900": {
+      "impresiones": 1,
       "clics": 0,
       "ctr": 0
     },
@@ -1036,12 +1021,22 @@
       "clics": 17,
       "ctr": 2.7
     },
+    "b1psBJOt40A": {
+      "impresiones": 1,
+      "clics": 0,
+      "ctr": 0
+    },
     "lidq_pTvTlo": {
-      "impresiones": 4,
+      "impresiones": 3,
       "clics": 0,
       "ctr": 0
     },
     "38xMuHE47eI": {
+      "impresiones": 2,
+      "clics": 0,
+      "ctr": 0
+    },
+    "i0_MPdpnh48": {
       "impresiones": 2,
       "clics": 0,
       "ctr": 0
@@ -1073,10 +1068,6 @@
     }
   },
   "dias": {
-    "2026-11-19": {
-      "impresiones": 150,
-      "ctr": 2.67
-    },
     "2026-11-20": {
       "impresiones": 146,
       "ctr": 2.74
@@ -1178,16 +1169,20 @@
       "ctr": 3.48
     },
     "2026-12-15": {
-      "impresiones": 148,
-      "ctr": 0.68
+      "impresiones": 151,
+      "ctr": 0.66
     },
     "2026-12-16": {
-      "impresiones": 154,
-      "ctr": 1.3
+      "impresiones": 153,
+      "ctr": 1.31
     },
     "2026-12-17": {
       "impresiones": 103,
       "ctr": 0.97
+    },
+    "2026-12-18": {
+      "impresiones": 80,
+      "ctr": 2.5
     }
   }
 }
