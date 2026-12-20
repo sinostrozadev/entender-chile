@@ -293,19 +293,19 @@ o Studio) si Santiago lo decide, y rehacer el guion con la lectura de GPT si lle
 
 ## PARA LA SESIÓN DE LA NOCHE (necesita secrets o rutinas)
 
-- [ ] **19-12: el cron de `metricas.yml` (06:30 Chile) ya no llegó a tiempo
-      tres días seguidos.** `bitacora/diaria/2026-12-17.md`,
-      `bitacora/diaria/2026-12-18.md` y `bitacora/diaria/2026-12-19.md`
-      tuvieron que tocar `bitacora/metricas/despertador.txt` a las 10:31
-      Chile porque `bitacora/metricas/2026-12-17.json`, `2026-12-18.json` y
-      `2026-12-19.json` no existían todavía. El botón a demanda
-      (`.github/workflows/metricas.yml`, comentario de cabecera) está
-      pensado justo para esto y funcionó las tres veces (`git log` muestra
-      el commit de métricas de cada día llegando recién después del push del
-      despertador), así que no se perdió ningún dato y por eso esta revisión
-      no manda notificación. Pero ya dejó de ser una excepción: conviene
-      mirar por qué el cron de las 09:30 UTC no dispara solo (cuota de
-      GitHub Actions, el cron en sí). Dueño: noche.
+- [ ] **19-12, AGUANTA: el cron de `metricas.yml` (06:30 Chile) ya no llegó a
+      tiempo cuatro días seguidos.** `bitacora/diaria/2026-12-17.md`,
+      `2026-12-18.md`, `2026-12-19.md` y `2026-12-20.md` tuvieron que tocar
+      `bitacora/metricas/despertador.txt` a las 10:31 Chile porque
+      `bitacora/metricas/2026-12-17.json` a `2026-12-20.json` no existían
+      todavía (`git log` del 20-12-2026 confirma el commit `métricas
+      2026-12-20 [bot]` llegando recién después del push del despertador).
+      El botón a demanda (`.github/workflows/metricas.yml`, comentario de
+      cabecera) está pensado justo para esto y funcionó las cuatro veces, así
+      que no se perdió ningún dato y por eso estas revisiones no mandan
+      notificación. Pero ya dejó de ser una excepción: conviene mirar por qué
+      el cron de las 09:30 UTC no dispara solo (cuota de GitHub Actions, el
+      cron en sí). Dueño: noche.
 
 - [ ] **14-11, AGUANTA: el render automático de la Clave de Codelco ya gastó
       sus tres reintentos antes de que llegue su fecha de producción.**
