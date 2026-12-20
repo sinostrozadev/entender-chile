@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-vaciado-aldeano
-pedido=contenido/urgente/PEDIDO-ruptura-vaciado-aldeano.md
-hallazgo=contenido/urgente/ruptura-vaciado-aldeano.md
-salida=contenido/caratulas/externos/ruptura/2026-12-20-vaciado-aldeano.png
+slug=ruptura-vaciados-oficios
+pedido=contenido/urgente/PEDIDO-ruptura-vaciados-oficios.md
+hallazgo=contenido/urgente/ruptura-vaciados-oficios.md
+salida=contenido/caratulas/externos/ruptura/2026-12-20-vaciados-oficios.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-20T07:28:57Z
+emitido_utc=2026-12-20T14:02:57Z
