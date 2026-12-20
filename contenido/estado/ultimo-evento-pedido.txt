@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-exiliado-correr-apuntando
-pedido=contenido/urgente/PEDIDO-ruptura-exiliado-correr-apuntando.md
-hallazgo=contenido/urgente/ruptura-exiliado-correr-apuntando.md
-salida=contenido/caratulas/externos/ruptura/2026-12-19-exiliado-correr-apuntando.png
+slug=ruptura-capas-apuntar
+pedido=contenido/urgente/PEDIDO-ruptura-capas-apuntar.md
+hallazgo=contenido/urgente/ruptura-capas-apuntar.md
+salida=contenido/caratulas/externos/ruptura/2026-12-20-exiliado-capas-apuntar.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-20T05:33:07Z
+emitido_utc=2026-12-20T05:41:16Z
