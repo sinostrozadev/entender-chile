@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-exiliado-estados
-pedido=contenido/urgente/PEDIDO-ruptura-exiliado-estados.md
-hallazgo=contenido/urgente/ruptura-exiliado-estados.md
-salida=contenido/caratulas/externos/ruptura/2026-12-20-exiliado-golpe-caida-victoria.png
+slug=ruptura-exiliado-piezas
+pedido=contenido/urgente/PEDIDO-ruptura-exiliado-piezas.md
+hallazgo=contenido/urgente/ruptura-exiliado-piezas.md
+salida=contenido/caratulas/externos/ruptura/2026-12-20-exiliado-piezas.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-20T14:16:53Z
+emitido_utc=2026-12-20T14:56:20Z
