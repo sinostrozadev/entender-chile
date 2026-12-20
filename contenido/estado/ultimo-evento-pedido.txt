@@ -5,4 +5,4 @@ pedido=contenido/urgente/PEDIDO-ruptura-armas-dos-manos.md
 hallazgo=contenido/urgente/ruptura-armas-dos-manos.md
 salida=contenido/caratulas/externos/ruptura/2026-12-20-armas-dos-manos.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-20T15:10:08Z
+emitido_utc=2026-12-20T15:22:26Z
