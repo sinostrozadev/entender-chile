@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-escenario-puerta-sur
-pedido=contenido/urgente/PEDIDO-ruptura-escenario-puerta-sur.md
-hallazgo=contenido/urgente/ruptura-escenario-puerta-sur.md
-salida=contenido/caratulas/externos/ruptura/2026-12-20-escenario-puerta-sur.png
+slug=ruptura-exiliado-piezas-v2
+pedido=contenido/urgente/PEDIDO-ruptura-exiliado-piezas-v2.md
+hallazgo=contenido/urgente/ruptura-exiliado-piezas-v2.md
+salida=contenido/caratulas/externos/ruptura/2026-12-21-exiliado-piezas-v2.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-21T03:33:33Z
+emitido_utc=2026-12-21T03:44:34Z
