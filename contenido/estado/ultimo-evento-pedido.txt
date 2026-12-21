@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-armas-dos-manos
-pedido=contenido/urgente/PEDIDO-ruptura-armas-dos-manos.md
-hallazgo=contenido/urgente/ruptura-armas-dos-manos.md
-salida=contenido/caratulas/externos/ruptura/2026-12-20-armas-dos-manos.png
+slug=linea-punteada-beagle-1978-b
+pedido=contenido/urgente/PEDIDO-linea-punteada-beagle-1978-b.md
+hallazgo=contenido/urgente/linea-punteada-beagle-1978-b.md
+salida=contenido/caratulas/externos/linea-punteada/2026-12-27-beagle-1978-b.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-21T03:07:33Z
+emitido_utc=2026-12-21T03:16:59Z
