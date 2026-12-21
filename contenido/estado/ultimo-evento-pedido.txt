@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=linea-punteada-beagle-1978-b
-pedido=contenido/urgente/PEDIDO-linea-punteada-beagle-1978-b.md
-hallazgo=contenido/urgente/linea-punteada-beagle-1978-b.md
-salida=contenido/caratulas/externos/linea-punteada/2026-12-27-beagle-1978-b.png
+slug=bolita-lab-paredes-largo-10-muros
+pedido=contenido/urgente/PEDIDO-bolita-lab-paredes-largo-10-muros.md
+hallazgo=contenido/urgente/bolita-lab-paredes-largo-10-muros.md
+salida=contenido/caratulas/externos/bolita-lab/paredes-largo-10-muros.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-21T03:28:23Z
+emitido_utc=2026-12-21T03:28:47Z
