@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=bolita-lab-paredes-largo-10-muros
-pedido=contenido/urgente/PEDIDO-bolita-lab-paredes-largo-10-muros.md
-hallazgo=contenido/urgente/bolita-lab-paredes-largo-10-muros.md
-salida=contenido/caratulas/externos/bolita-lab/paredes-largo-10-muros.png
+slug=ruptura-escenario-puerta-sur
+pedido=contenido/urgente/PEDIDO-ruptura-escenario-puerta-sur.md
+hallazgo=contenido/urgente/ruptura-escenario-puerta-sur.md
+salida=contenido/caratulas/externos/ruptura/2026-12-20-escenario-puerta-sur.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-21T03:28:47Z
+emitido_utc=2026-12-21T03:33:33Z
