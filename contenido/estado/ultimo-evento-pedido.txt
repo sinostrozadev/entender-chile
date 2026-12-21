@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-exiliado-piezas-v2
-pedido=contenido/urgente/PEDIDO-ruptura-exiliado-piezas-v2.md
-hallazgo=contenido/urgente/ruptura-exiliado-piezas-v2.md
-salida=contenido/caratulas/externos/ruptura/2026-12-21-exiliado-piezas-v2.png
+slug=ruptura-guardianes
+pedido=contenido/urgente/PEDIDO-ruptura-guardianes.md
+hallazgo=contenido/urgente/ruptura-guardianes.md
+salida=contenido/caratulas/externos/ruptura/2026-12-21-guardianes.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-21T03:44:34Z
+emitido_utc=2026-12-21T03:56:02Z
