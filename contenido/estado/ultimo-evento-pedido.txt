@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-losetas-variantes
-pedido=contenido/urgente/PEDIDO-ruptura-losetas-variantes.md
-hallazgo=contenido/urgente/ruptura-losetas-variantes.md
-salida=contenido/caratulas/externos/ruptura/2026-12-22-losetas-variantes.png
+slug=linea-punteada-beagle-1978-c
+pedido=contenido/urgente/PEDIDO-linea-punteada-beagle-1978-c.md
+hallazgo=contenido/urgente/linea-punteada-beagle-1978-c.md
+salida=contenido/caratulas/externos/linea-punteada/2026-12-27-beagle-1978-c.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-22T03:27:23Z
+emitido_utc=2026-12-22T04:22:17Z
