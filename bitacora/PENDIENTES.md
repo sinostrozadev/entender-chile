@@ -294,14 +294,14 @@ o Studio) si Santiago lo decide, y rehacer el guion con la lectura de GPT si lle
 ## PARA LA SESIÓN DE LA NOCHE (necesita secrets o rutinas)
 
 - [ ] **19-12, AGUANTA: el cron de `metricas.yml` (06:30 Chile) ya no llegó a
-      tiempo cinco días seguidos.** `bitacora/diaria/2026-12-17.md` a
-      `2026-12-21.md` tuvieron que tocar `bitacora/metricas/despertador.txt`
+      tiempo seis días seguidos.** `bitacora/diaria/2026-12-17.md` a
+      `2026-12-22.md` tuvieron que tocar `bitacora/metricas/despertador.txt`
       a las 10:31 o 10:32 Chile porque `bitacora/metricas/2026-12-17.json` a
-      `2026-12-21.json` no existían todavía (`git log` del 21-12-2026
-      confirma el commit `métricas 2026-12-21 [bot]` llegando recién después
+      `2026-12-22.json` no existían todavía (`git log` del 22-12-2026
+      confirma el commit `métricas 2026-12-22 [bot]` llegando recién después
       del push del despertador). El botón a demanda
       (`.github/workflows/metricas.yml`, comentario de cabecera) está
-      pensado justo para esto y funcionó las cinco veces, así que no se
+      pensado justo para esto y funcionó las seis veces, así que no se
       perdió ningún dato y por eso estas revisiones no mandan notificación.
       Pero ya dejó de ser una excepción: conviene mirar por qué el cron de
       las 09:30 UTC no dispara solo (cuota de GitHub Actions, el cron en
