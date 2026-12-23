@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-capataz-anim
-pedido=contenido/urgente/PEDIDO-ruptura-capataz-anim.md
-hallazgo=contenido/urgente/ruptura-capataz-anim.md
-salida=contenido/caratulas/externos/ruptura/2026-12-23-capataz-caminar-ataque.png
+slug=ruptura-farolero-anim
+pedido=contenido/urgente/PEDIDO-ruptura-farolero-anim.md
+hallazgo=contenido/urgente/ruptura-farolero-anim.md
+salida=contenido/caratulas/externos/ruptura/2026-12-23-farolero-caminar-ataque.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-23T04:27:12Z
+emitido_utc=2026-12-23T04:33:47Z
