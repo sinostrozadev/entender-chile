@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=linea-punteada-duelo-chile-argentina
-pedido=contenido/urgente/PEDIDO-linea-punteada-duelo-chile-argentina.md
-hallazgo=contenido/urgente/linea-punteada-duelo-chile-argentina.md
-salida=contenido/caratulas/externos/linea-punteada/2027-01-10-duelo-chile-argentina.png
+slug=bolita-lab-bolitas-elementos
+pedido=contenido/urgente/PEDIDO-bolita-lab-bolitas-elementos.md
+hallazgo=contenido/urgente/bolita-lab-bolitas-elementos.md
+salida=contenido/caratulas/externos/bolita-lab/2026-12-23-bolitas-elementos.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-23T02:49:27Z
+emitido_utc=2026-12-23T03:46:46Z
