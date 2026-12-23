@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=linea-punteada-beagle-1978-c
-pedido=contenido/urgente/PEDIDO-linea-punteada-beagle-1978-c.md
-hallazgo=contenido/urgente/linea-punteada-beagle-1978-c.md
-salida=contenido/caratulas/externos/linea-punteada/2026-12-27-beagle-1978-c.png
+slug=linea-punteada-duelo-peru-chile
+pedido=contenido/urgente/PEDIDO-linea-punteada-duelo-peru-chile.md
+hallazgo=contenido/urgente/linea-punteada-duelo-peru-chile.md
+salida=contenido/caratulas/externos/linea-punteada/2027-01-03-duelo-peru-chile.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-22T04:22:17Z
+emitido_utc=2026-12-23T01:56:30Z
