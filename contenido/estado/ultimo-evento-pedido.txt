@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-segador-anim
-pedido=contenido/urgente/PEDIDO-ruptura-segador-anim.md
-hallazgo=contenido/urgente/ruptura-segador-anim.md
-salida=contenido/caratulas/externos/ruptura/2026-12-23-segador-caminar-ataque.png
+slug=ruptura-capataz-anim
+pedido=contenido/urgente/PEDIDO-ruptura-capataz-anim.md
+hallazgo=contenido/urgente/ruptura-capataz-anim.md
+salida=contenido/caratulas/externos/ruptura/2026-12-23-capataz-caminar-ataque.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-23T04:22:28Z
+emitido_utc=2026-12-23T04:27:12Z
