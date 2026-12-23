@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-guardia-anim
-pedido=contenido/urgente/PEDIDO-ruptura-guardia-anim.md
-hallazgo=contenido/urgente/ruptura-guardia-anim.md
-salida=contenido/caratulas/externos/ruptura/2026-12-23-guardia-caminar-ataque.png
+slug=ruptura-segador-anim
+pedido=contenido/urgente/PEDIDO-ruptura-segador-anim.md
+hallazgo=contenido/urgente/ruptura-segador-anim.md
+salida=contenido/caratulas/externos/ruptura/2026-12-23-segador-caminar-ataque.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-23T04:17:41Z
+emitido_utc=2026-12-23T04:22:28Z
