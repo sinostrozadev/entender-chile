@@ -2,7 +2,7 @@ Tarea: imagen
 Salida: contenido/caratulas/externos/numeros-rojos/2026-12-31-peru-ecuador-tlc.png
 Prompt: prompts/imagen-caratula.md
 Canal: En Números Rojos (externo, @enumerosrojos)
-Para: largo 16:9 "Perú firmó con Estados Unidos y Ecuador no. ¿Quién ganó?" (al subir, publica 2026-12-31 19:00 Chile)
+Para: largo 16:9 "Perú tiene TLC con EE. UU. y Ecuador no. ¿Quién ganó?" (al subir, publica 2026-12-31 19:00 Chile)
 
 # Carátula del largo PERÚ vs ECUADOR, molde "dos mapas" (docs/PEDIDO-CARATULA-MOLDE.md de numeros-rojos)
 
