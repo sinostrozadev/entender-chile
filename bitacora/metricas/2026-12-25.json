@@ -2,7 +2,7 @@
   "fecha": "2026-12-25",
   "canal": {
     "suscriptores": 66,
-    "vistas": 32069,
+    "vistas": 32071,
     "videos": 256
   },
   "videos": {
@@ -10,7 +10,7 @@
       "titulo": "¿Por qué Ñuble se queda con la planta y sin la remolacha?",
       "publicado": "2026-12-09",
       "estado": "public",
-      "vistas": 80,
+      "vistas": 81,
       "meGusta": 1,
       "comentarios": 0,
       "durSeg": 621
@@ -82,7 +82,7 @@
       "titulo": "¿Por qué Valparaíso dejó de ser el Puerto Principal?",
       "publicado": "2026-12-02",
       "estado": "public",
-      "vistas": 88,
+      "vistas": 89,
       "meGusta": 1,
       "comentarios": 0,
       "durSeg": 630
@@ -2224,7 +2224,7 @@
       "titulo": "¿Cómo funcionan los fondos generacionales y qué riesgo asumen?",
       "publicado": "2026-09-02",
       "estado": "public",
-      "vistas": 234,
+      "vistas": 233,
       "meGusta": 3,
       "comentarios": 1,
       "durSeg": 682
