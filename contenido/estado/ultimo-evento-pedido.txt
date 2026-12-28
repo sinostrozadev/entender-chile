@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=numeros-rojos-brasil-peru-salud
-pedido=contenido/urgente/PEDIDO-numeros-rojos-brasil-peru-salud.md
-hallazgo=contenido/urgente/numeros-rojos-brasil-peru-salud.md
-salida=contenido/caratulas/externos/numeros-rojos/2027-01-03-brasil-peru-salud.png
+slug=numeros-rojos-argentina-peru-dolar
+pedido=contenido/urgente/PEDIDO-numeros-rojos-argentina-peru-dolar.md
+hallazgo=contenido/urgente/numeros-rojos-argentina-peru-dolar.md
+salida=contenido/caratulas/externos/numeros-rojos/2027-01-03-argentina-peru-dolar.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-28T02:10:46Z
+emitido_utc=2026-12-28T02:11:28Z
