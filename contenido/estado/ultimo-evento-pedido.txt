@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=ruptura-farolero-anim
-pedido=contenido/urgente/PEDIDO-ruptura-farolero-anim.md
-hallazgo=contenido/urgente/ruptura-farolero-anim.md
-salida=contenido/caratulas/externos/ruptura/2026-12-23-farolero-caminar-ataque.png
+slug=numeros-rojos-brasil-peru-salud
+pedido=contenido/urgente/PEDIDO-numeros-rojos-brasil-peru-salud.md
+hallazgo=contenido/urgente/numeros-rojos-brasil-peru-salud.md
+salida=contenido/caratulas/externos/numeros-rojos/2027-01-03-brasil-peru-salud.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-28T01:54:47Z
+emitido_utc=2026-12-28T02:10:46Z
