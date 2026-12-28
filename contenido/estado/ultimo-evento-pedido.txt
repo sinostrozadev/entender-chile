@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=numeros-rojos-peru-ecuador-tlc
-pedido=contenido/urgente/PEDIDO-numeros-rojos-peru-ecuador-tlc.md
-hallazgo=contenido/urgente/numeros-rojos-peru-ecuador-tlc.md
-salida=contenido/caratulas/externos/numeros-rojos/2026-12-31-peru-ecuador-tlc.png
+slug=ruptura-farolero-anim
+pedido=contenido/urgente/PEDIDO-ruptura-farolero-anim.md
+hallazgo=contenido/urgente/ruptura-farolero-anim.md
+salida=contenido/caratulas/externos/ruptura/2026-12-23-farolero-caminar-ataque.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-28T01:48:39Z
+emitido_utc=2026-12-28T01:54:47Z
