@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=numeros-rojos-argentina-peru-dolar
-pedido=contenido/urgente/PEDIDO-numeros-rojos-argentina-peru-dolar.md
-hallazgo=contenido/urgente/numeros-rojos-argentina-peru-dolar.md
-salida=contenido/caratulas/externos/numeros-rojos/2027-01-03-argentina-peru-dolar.png
+slug=numeros-rojos-ecuador-peru-luz
+pedido=contenido/urgente/PEDIDO-numeros-rojos-ecuador-peru-luz.md
+hallazgo=contenido/urgente/numeros-rojos-ecuador-peru-luz.md
+salida=contenido/caratulas/externos/numeros-rojos/2027-01-10-ecuador-peru-luz.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-28T02:11:28Z
+emitido_utc=2026-12-31T20:49:43Z
