@@ -1,8 +1,8 @@
 flujo=pedido
 tarea=imagen
-slug=numeros-rojos-ecuador-peru-luz
-pedido=contenido/urgente/PEDIDO-numeros-rojos-ecuador-peru-luz.md
-hallazgo=contenido/urgente/numeros-rojos-ecuador-peru-luz.md
-salida=contenido/caratulas/externos/numeros-rojos/2027-01-10-ecuador-peru-luz.png
+slug=numeros-rojos-chile-peru-codelco
+pedido=contenido/urgente/PEDIDO-numeros-rojos-chile-peru-codelco.md
+hallazgo=contenido/urgente/numeros-rojos-chile-peru-codelco.md
+salida=contenido/caratulas/externos/numeros-rojos/2027-01-07-chile-peru-codelco.png
 prompt=prompts/imagen-caratula.md
-emitido_utc=2026-12-31T20:49:43Z
+emitido_utc=2026-12-31T21:26:34Z
